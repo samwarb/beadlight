@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="300" viewBox="0 0 230 300">
+  <defs>
+    <radialGradient id="nacre" cx=".32" cy=".24" r=".76">
+      <stop stop-color="white"/><stop offset=".25" stop-color="#fffcf3"/>
+      <stop offset=".56" stop-color="#efe2cb"/><stop offset=".83" stop-color="#b39874"/>
+      <stop offset="1" stop-color="#dfc799"/>
+    </radialGradient>
+    <radialGradient id="metal" cx=".28" cy=".23" r=".78">
+      <stop stop-color="#fffce2"/><stop offset=".28" stop-color="#ffe196"/>
+      <stop offset=".6" stop-color="#d29532"/><stop offset=".89" stop-color="#925317"/>
+      <stop offset="1" stop-color="#edb654"/>
+    </radialGradient>
+    <linearGradient id="leaf" x2="1" y2=".5">
+      <stop stop-color="#a7691c"/><stop offset=".24" stop-color="#f3c269"/>
+      <stop offset=".5" stop-color="#fff1b6"/><stop offset=".8" stop-color="#d3912f"/>
+      <stop offset="1" stop-color="#ab7224"/>
+    </linearGradient>
+    <circle id="pearl" r="4.1" fill="url(#nacre)" stroke="#b59054" stroke-width=".37"/>
+    <circle id="gold" r="5.7" fill="url(#metal)" stroke="#b37822" stroke-width=".4"/>
+    <filter id="shade" x="-20%" y="-15%" width="145%" height="135%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="1.2" dy="2.5" stdDeviation="1.5" flood-color="#6a411b" flood-opacity=".34"/>
+    </filter>
+  </defs>
+  <g filter="url(#shade)">
+    <g fill="none" stroke="#b98235">
+      <ellipse cx="115" cy="94" rx="87" ry="84" stroke-width="1.3"/>
+      <ellipse cx="115" cy="94" rx="87" ry="84" stroke-width="2.7" stroke-dasharray="1.2 3.68"/>
+      <path d="M115 178v78" stroke-width="2"/>
+    </g>
+    <use href="#pearl" x="124.92" y="177.45"/>
+    <use href="#pearl" x="134.71" y="175.82"/>
+    <use href="#pearl" x="144.24" y="173.11"/>
+    <use href="#pearl" x="153.39" y="169.38"/>
+    <use href="#pearl" x="162.04" y="164.67"/>
+    <use href="#pearl" x="170.07" y="159.03"/>
+    <use href="#pearl" x="177.39" y="152.54"/>
+    <use href="#pearl" x="183.90" y="145.29"/>
+    <use href="#pearl" x="189.50" y="137.38"/>
+    <use href="#pearl" x="194.14" y="128.89"/>
+    <use href="#gold" x="197.74" y="119.96"/>
+    <use href="#pearl" x="200.27" y="110.68"/>
+    <use href="#pearl" x="201.68" y="101.19"/>
+    <use href="#pearl" x="201.96" y="91.60"/>
+    <use href="#pearl" x="201.11" y="82.05"/>
+    <use href="#pearl" x="199.14" y="72.65"/>
+    <use href="#pearl" x="196.07" y="63.52"/>
+    <use href="#pearl" x="191.95" y="54.80"/>
+    <use href="#pearl" x="186.82" y="46.59"/>
+    <use href="#pearl" x="180.75" y="38.99"/>
+    <use href="#pearl" x="173.83" y="32.11"/>
+    <use href="#gold" x="166.14" y="26.04"/>
+    <use href="#pearl" x="157.78" y="20.86"/>
+    <use href="#pearl" x="148.87" y="16.63"/>
+    <use href="#pearl" x="139.51" y="13.40"/>
+    <use href="#pearl" x="129.84" y="11.23"/>
+    <use href="#pearl" x="119.97" y="10.14"/>
+    <use href="#pearl" x="110.03" y="10.14"/>
+    <use href="#pearl" x="100.16" y="11.23"/>
+    <use href="#pearl" x="90.49" y="13.40"/>
+    <use href="#pearl" x="81.13" y="16.63"/>
+    <use href="#pearl" x="72.22" y="20.86"/>
+    <use href="#gold" x="63.86" y="26.04"/>
+    <use href="#pearl" x="56.17" y="32.11"/>
+    <use href="#pearl" x="49.25" y="38.99"/>
+    <use href="#pearl" x="43.18" y="46.59"/>
+    <use href="#pearl" x="38.05" y="54.80"/>
+    <use href="#pearl" x="33.93" y="63.52"/>
+    <use href="#pearl" x="30.86" y="72.65"/>
+    <use href="#pearl" x="28.89" y="82.05"/>
+    <use href="#pearl" x="28.04" y="91.60"/>
+    <use href="#pearl" x="28.32" y="101.19"/>
+    <use href="#pearl" x="29.73" y="110.68"/>
+    <use href="#gold" x="32.26" y="119.96"/>
+    <use href="#pearl" x="35.86" y="128.89"/>
+    <use href="#pearl" x="40.50" y="137.38"/>
+    <use href="#pearl" x="46.10" y="145.29"/>
+    <use href="#pearl" x="52.61" y="152.54"/>
+    <use href="#pearl" x="59.93" y="159.03"/>
+    <use href="#pearl" x="67.96" y="164.67"/>
+    <use href="#pearl" x="76.61" y="169.38"/>
+    <use href="#pearl" x="85.76" y="173.11"/>
+    <use href="#pearl" x="95.29" y="175.82"/>
+    <use href="#pearl" x="105.08" y="177.45"/>
+    <ellipse cx="115" cy="178" rx="9" ry="11" fill="url(#leaf)" stroke="#a36824"/>
+    <ellipse cx="115" cy="178" rx="6.5" ry="8.5" fill="none" stroke="#ae7323"/>
+    <path d="M115 171v13m-4-8h8" stroke="#af7327" stroke-width="1.6"/>
+    <use href="#gold" x="115" y="198"/>
+    <use href="#pearl" x="115" y="210"/>
+    <use href="#pearl" x="115" y="220"/>
+    <use href="#pearl" x="115" y="230"/>
+    <use href="#gold" x="115" y="242"/>
+    <circle cx="115" cy="252" r="2.5" stroke="#b37d29" stroke-width="1.5" fill="none"/>
+    <path d="M111 255h8v10h10v8h-10v18h-8v-18h-10v-8h10Z" stroke="#a56a23" stroke-linejoin="round" fill="url(#leaf)"/>
+    <path d="M115 257v32m-12-20h24" stroke="#b9832e" stroke-width="3"/>
+    <path d="M115 257v32m-12-20h24" stroke="#ffe5a3" stroke-width="1.5"/>
+  </g>
+</svg>

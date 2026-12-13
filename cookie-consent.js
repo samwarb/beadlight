@@ -37,8 +37,8 @@
     const privacyPath = document.documentElement.dataset.privacyPath || `${root}/privacy/`;
     banner.setAttribute("aria-label", isSpanish ? "Preferencias de privacidad" : "Cookie preferences");
     banner.innerHTML = isSpanish
-      ? `<div class="cookie-consent-copy"><strong>Opciones de privacidad</strong><p>Beadlight utiliza Google Analytics para comprender las visitas, las fuentes de tráfico y los clics en enlaces a las tiendas. La analítica está activa salvo que la rechaces.</p><a href="${privacyPath}">Lee nuestra política de privacidad</a></div><div class="cookie-consent-actions"><button type="button" data-cookie-choice="reject">Rechazar analítica</button><button type="button" data-cookie-choice="accept">Mantener la analítica</button></div>`
-      : `<div class="cookie-consent-copy"><strong>Privacy choices</strong><p>Beadlight uses Google Analytics to understand visits, traffic sources and store-link clicks. Analytics is active unless you reject it.</p><a href="${privacyPath}">Read our privacy policy</a></div><div class="cookie-consent-actions"><button type="button" data-cookie-choice="reject">Reject analytics</button><button type="button" data-cookie-choice="accept">Keep analytics on</button></div>`;
+      ? `<p>Google Analytics mide visitas y clics salvo que lo rechaces. <a href="${privacyPath}">Privacidad</a></p><div class="cookie-consent-actions"><button type="button" data-cookie-choice="reject">Rechazar</button><button type="button" data-cookie-choice="accept">Aceptar</button></div>`
+      : `<p>Google Analytics measures visits and store clicks unless you opt out. <a href="${privacyPath}">Privacy policy</a></p><div class="cookie-consent-actions"><button type="button" data-cookie-choice="reject">Reject</button><button type="button" data-cookie-choice="accept">Accept</button></div>`;
     document.body.appendChild(banner);
     banner.addEventListener("click", function (event) {
       const button = event.target.closest("[data-cookie-choice]");
@@ -65,7 +65,7 @@
       button.remove();
       init();
     });
-    document.body.appendChild(button);
+    (document.querySelector("[data-consent-slot]") || document.body).appendChild(button);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { init(); if (getConsent()) addSettingsButton(); });

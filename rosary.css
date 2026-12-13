@@ -1,0 +1,177 @@
+.hero {
+  position: relative; isolation: isolate; background: var(--paper);
+  --phone: clamp(254px, min(20vw, 31vh), 318px);
+}
+.hero::before, .hero::after {
+  content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: min(100%, 51vw);
+}
+.hero::before {
+  background: url("assets/chapel.webp") center bottom / 100% 100% no-repeat;
+  mask-image: linear-gradient(to bottom, transparent, #0003 30%, #0007 53%, black 85%),
+    linear-gradient(153deg, transparent 43%, black 70%);
+}
+.hero::after {
+  background: linear-gradient(0deg, var(--night), transparent 9%),
+    radial-gradient(ellipse 55% 80% at 13% 20%, var(--paper) 15%, #fcf9f2cd 54%, transparent 85%);
+}
+.opening {
+  display: grid; grid-template-columns: 54% 46%; align-items: center;
+  min-height: clamp(640px, 49vw, 810px); padding-block: clamp(38px, 3.5vw, 65px) clamp(46px, 4.6vw, 82px);
+}
+.invitation { padding-bottom: clamp(72px, 7vw, 112px); position: relative }
+.invitation .eyebrow { display: flex; gap: 15px; align-items: center; letter-spacing: .19em }
+.invitation .eyebrow::before { content: ""; width: 42px; height: 1px; background: var(--gold) }
+.invitation h1 { font-size: clamp(4rem, 6.65vw, 6.45rem); line-height: .985; font-weight: 400; letter-spacing: -.05em; margin-top: .23em; text-wrap: initial }
+.invitation em { display: block; color: #a27330; letter-spacing: -.044em }
+.intro { font-size: clamp(1.1rem, 1.42vw, 1.35rem); line-height: 1.56; max-width: 25em; margin: 1.25em 0 1.65em; letter-spacing: -.014em }
+.badges { display: flex; align-items: center; gap: 14px }
+.badges a {
+  display: flex; align-items: center; justify-content: center; gap: .44em; border-radius: .43em;
+  background: #101318; color: white; text-align: left; line-height: 1; text-decoration: none;
+  font: 500 clamp(1.15rem, 1.55vw, 1.42rem)/1 var(--sans); padding: .43em .7em;
+  min-width: 7.45em; height: 2.68em; white-space: nowrap; letter-spacing: -.035em;
+  transition: transform .2s ease, background .2s;
+}
+.badges svg { width: 1.24em }
+.badges small { display: block; font: 500 .49em/1.2 var(--sans); letter-spacing: .01em }
+.badges a:hover { transform: translateY(-3px); background: var(--navy) }
+
+/* The preview has no screenshot hotspots. The entire decade can be prayed here. */
+.device { position: relative; width: var(--phone); justify-self: center; margin-right: 30%; container-type: inline-size }
+.rim {
+  position: relative; aspect-ratio: 1/2.04; border-radius: 15.6% / 7.65%; padding: 3.75cqw;
+  background: #0b0a09; border: 1px solid #36302c;
+  box-shadow: inset 0 0 0 1px #c1b6a7, inset 0 0 0 2.3px #625b55, inset 0 0 0 2.8px #c1b6a7,
+    0 32px 40px -12px rgba(15,25,40,.28), 0 9px 18px -6px rgba(39,31,23,.26);
+}
+.rim::before,.rim::after { content: ""; position: absolute; top: 24%; width: 1cqw; height: 7%; border-radius: 1px; background: #585349; z-index: -1 }
+.rim::before { left: -1cqw; box-shadow: 0 17cqw #585349 }
+.rim::after { right: -1cqw; top: 30%; height: 11% }
+.screen {
+  position: absolute; inset: 3.75cqw; border-radius: 12.6cqw; color: var(--navy);
+  text-align: center; background: radial-gradient(ellipse at 75% 0%, #fffdf9, transparent 57%), linear-gradient(140deg, #fffbf4, #f9eedf);
+  overflow: hidden; display: flex; flex-direction: column;
+}
+.screen::before { content: ""; position: absolute; width: 31cqw; height: 8.9cqw; left: 50%; top: 2.6cqw; transform: translateX(-50%); background: #080909; border-radius: 10cqw }
+.screen::after { content: ""; position: absolute; width: 31cqw; background: #17191d; border-radius: 3cqw; height: 1.15cqw; bottom: 2.55cqw; left: 50%; transform: translateX(-50%) }
+.status { display: flex; justify-content: space-between; padding: 4.4cqw 7.3cqw 5.4cqw 9cqw; color: #17191d; font: 700 4cqw/1.25 Arial,sans-serif }
+.status svg { width: 17.5cqw }
+.screen-head { margin-top: 2.6cqw; font: 600 9.6cqw/1.12 var(--serif); letter-spacing: -.05em }
+.phone-start, .practice { display: flex; flex-direction: column; align-items: center; flex: 1; padding: 0 6cqw 10.7cqw; min-height: 0 }
+.beads { width: 75cqw; height: 97cqw; margin: 5.75cqw auto 6.4cqw }
+.phone-label { font: 600 3.4cqw/1.4 var(--sans); text-transform: uppercase; color: #896027; letter-spacing: .12em }
+.phone-mystery { font: 500 7.65cqw/1.1 var(--serif); letter-spacing: -.035em; margin-top: 1.4cqw }
+.begin, .advance, .back {
+  display: flex; align-items: center; justify-content: center; gap: 3cqw; width: 100%; height: 16cqw;
+  color: #34230e; background: linear-gradient(110deg, #f8d484, #e6af4f); border-radius: 14cqw;
+  font-size: 4.95cqw; font-weight: 600; text-decoration: none; margin-top: auto;
+}
+.begin span, .back { font: 400 7cqw/1 var(--sans) }
+.begin:hover,.advance:hover { background: #f5c267 }
+.exit-prayer { position: absolute; right: 3cqw; top: 15cqw; width: 16cqw; height: 16cqw; font: 400 8cqw/1 var(--sans) }
+.intent { font: italic 6.4cqw/1.2 var(--serif); margin: 6cqw 0 3cqw; color: var(--ochre) }
+.decade-beads { display: flex; gap: 2.1cqw }
+.decade-beads i { width: 4cqw; aspect-ratio: 1; border-radius: 100%; border: 1px solid var(--gold) }
+.decade-beads .prayed { background: var(--gold) }
+.prayer { min-height: 0; margin-block: 5cqw; padding-inline: 1.4cqw; overflow-y: auto; scrollbar-width: thin; font: 400 5.65cqw/1.32 var(--serif) }
+.prayer strong { font-size: 6cqw; font-weight: 600 }
+.prayer p { margin: 1.6cqw 0 }
+.step-controls { display: flex; gap: 3cqw; margin-top: auto; width: 100% }
+.back { background: transparent; border: 1px solid #d2b483; width: 18cqw; flex-shrink: 0 }
+
+.week { background: var(--night); color: var(--paper) }
+.week-inner, .day-heading, .day-picker { display: flex; align-items: center }
+.week-inner { justify-content: space-between; padding: 26px 0 42px; gap: 20px }
+.day-heading { gap: 1.6rem; min-width: 32% }
+.day-heading svg { color: #d7ac67 }
+.day-heading .eyebrow { color: #e6bd7c; font-size: .7rem }
+.day-heading h2 { margin: .15em 0 0; color: inherit; font-size: clamp(1.95rem, 2.6vw, 2.8rem); font-weight: 400 }
+.day-picker { gap: clamp(4px, .87vw, 16px) }
+.day-picker button { border-radius: 100%; width: clamp(44px, 3.7vw, 58px); aspect-ratio: 1; font-size: .89rem; text-transform: capitalize; border: 1px solid transparent }
+.day-picker button:hover { border-color: #efcc92 }
+.day-picker [aria-pressed=true] { background: #f2d39f; color: var(--navy); font-weight: 600 }
+.week-guide { color: inherit; font-size: .94rem; white-space: nowrap }
+.week-guide span { color: #e6bd7c }
+.week-guide:hover { text-decoration: underline }
+
+.features,.story,.plans .wrap,.questions { display: grid; align-items: center; grid-template-columns: 1fr 1fr; column-gap: 9% }
+.illustration img,.story img { width: 100%; object-fit: cover }
+.illustration img { aspect-ratio: .9; border-radius: 50% 50% 2px 2px / 45% 45% 2px 2px }
+.feature-list { margin-block: 2rem }
+details { border-bottom: 1px solid var(--line) }
+summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; color: var(--navy); font-weight: 500; font-size: clamp(1.1rem,1.45vw,1.42rem); letter-spacing: -.02em; padding: 1.11rem 0; line-height: 1.4 }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; font: 400 1.5rem/1 var(--sans); color: var(--ochre) }
+details[open] summary::after { content: "−" }
+details p { padding: 0 1.5rem 1.4rem 0; font-size: 1.02rem; max-width: 54ch }
+.plans { background: var(--sand) }
+.plans .wrap,.questions { grid-template-columns: 36% 1fr }
+.price-lead h2 + p,.story h2 + p { margin-top: 1.5rem }
+.price-lead a,.questions a,.story a { margin-top: 1.75rem }
+.plans dl div + div { border-top: 1px solid #d4c8b5; margin-top: 1.6rem; padding-top: 1.6rem }
+.plans dt { display: flex; align-items: baseline; justify-content: space-between; color: var(--navy); font: 500 2.15rem/1.2 var(--serif); letter-spacing: -.025em; gap: .5rem; flex-wrap: wrap }
+.plans dt span { font: 600 1.12rem var(--sans); color: var(--ochre) }
+.plans dd { margin-top: .65rem }
+.story img { aspect-ratio: 1.22; border-radius: 3px }
+.questions { align-items: start; border-top: 1px solid var(--line) }
+.faq-list details:first-child summary { padding-top: 0 }
+
+@media (min-width: 1800px) {
+  .hero::before, .hero::after { height: 100% }
+}
+@media (max-width: 1160px) {
+  .hero { --phone: 244px }
+  .opening { min-height: 610px }
+  .device { margin-right: 29% }
+  .day-heading { gap: 1rem }
+  .day-picker { gap: 3px }
+}
+@media (max-width: 980px) {
+  .hero { --phone: clamp(205px, 25vw, 238px) }
+  .device { margin-right: 24% }
+  .opening { min-height: 560px }
+  .invitation h1 { font-size: 7.35vw }
+  .intro { max-width: 95%; font-size: 1.035rem }
+  .invitation { padding-bottom: 45px }
+  .badges a { font-size: 1.07rem }
+  .week-guide { display: none }
+  .features,.story,.plans .wrap,.questions { gap: 3rem; grid-template-columns: 40% 1fr }
+  .story { grid-template-columns: 1fr 40% }
+  .illustration img,.story img { aspect-ratio: .74 }
+}
+@media (max-width: 740px) {
+  .hero { --phone: clamp(204px, 51vw, 240px) }
+  .opening { display: flex; flex-direction: column; gap: 34px; padding: 48px 0 32px }
+  .invitation { padding: 0; text-align: center }
+  .invitation .eyebrow { justify-content: center; font-size: .66rem; gap: 10px }
+  .invitation .eyebrow::before, .invitation .eyebrow::after { content: ""; width: 20px; height: 1px; background: var(--gold) }
+  .invitation h1 { margin-top: .28em; font-size: clamp(2.8rem, 13.6vw, 4.8rem); line-height: 1.01 }
+  .intro { max-width: 26em; margin: 1.2em auto 1.4em; font-size: 1.02rem; line-height: 1.5 }
+  .badges { justify-content: center; gap: 10px }
+  .badges a { font-size: min(4.75vw,1.2rem) }
+  .hero::before,.hero::after { height: calc(var(--phone) * 2.4) }
+  .hero::before {
+    background-size: auto 100%; background-position: 91% bottom;
+    mask-image: linear-gradient(transparent, #0006 21%, #000 56%);
+  }
+  .hero::after { background: linear-gradient(0deg, var(--night), transparent 9%) }
+  .device { margin-right: 0 }
+  .week-inner { flex-direction: column; gap: 1.4rem; padding-block: 14px 40px }
+  .day-picker { width: min(100%, 405px); justify-content: space-between; gap: 1px }
+  .day-picker button { width: min(11.7vw, 50px); font-size: .82rem }
+  .day-heading svg { width: 44px }
+  .day-heading h2 { font-size: 2.15rem }
+  .day-heading .eyebrow { font-size: .63rem }
+  .week-guide { display: flex }
+  .features,.story,.plans .wrap,.questions { grid-template-columns: 100%; gap: 2rem }
+  .illustration img, .story img { aspect-ratio: 1.6; border-radius: 2px }
+  .feature-list { margin-block: 1.3rem }
+}
+@media (max-width: 380px) {
+  .invitation h1 { font-size: 13vw }
+  .intro { font-size: .96rem }
+  .badges { gap: 7px }
+  .badges a { font-size: 4.5vw }
+  .day-heading { gap: .65rem }
+  .day-heading h2 { font-size: 1.85rem }
+}

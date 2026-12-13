@@ -1,0 +1,38 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <div>
+        <a class="wordmark" href="{{ nav.home }}"><img src="/assets/mark.svg" width="38" height="44" alt="">Beadlight</a>
+        <p>{{ nav.tagline }}</p>
+        <a href="{{ nav.switchUrl }}" lang="{{ nav.other }}">{{ nav.language }}</a>
+      </div>
+      <div>
+        <strong>{{ nav.app }}</strong>
+        <a href="{{ nav.home }}#features">{{ nav.features }}</a>
+        <a href="{{ nav.home }}#guided-audio">{{ nav.audio }}</a>
+        <a href="{{ nav.home }}#pricing">{{ nav.pricing }}</a>
+        <a href="{{ nav.home }}download/" data-analytics-event="download_click">{{ nav.download }}</a>
+      </div>
+      <div>
+        <strong>{{ nav.explore }}</strong>
+        <a href="/how-to-pray-the-rosary/">{{ nav.guide }}</a>
+        <a href="{{ nav.home }}#story">{{ nav.story }}</a>
+        <a href="/blog/">Blog</a>
+        <a href="/roadmap/" data-analytics-event="roadmap_navigation">{{ nav.roadmap }}</a>
+      </div>
+      <div>
+        <strong>{{ nav.support }}</strong>
+        <a href="{{ nav.home }}#faq">{{ nav.faq }}</a>
+        <a href="{{ nav.home }}support/" data-analytics-event="support_navigation">{{ nav.contact }}</a>
+        <a href="/support/tickets/">{{ nav.tickets }}</a>
+        <a href="{{ nav.home }}delete-account/">{{ nav.delete }}</a>
+      </div>
+    </div>
+    <div class="legal-links">
+      <span>© {{ site.time | date: "%Y" }} Beadlight. {{ nav.operator }}</span>
+      <a href="{{ nav.home }}privacy/">{{ nav.privacy }}</a>
+      <span data-consent-slot></span>
+      <a href="https://dailyshipped.com/startup/beadlight?ref=badge">Daily Shipped ↗</a>
+    </div>
+  </div>
+</footer>

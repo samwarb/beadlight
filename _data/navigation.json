@@ -1,0 +1,22 @@
+{
+  "en": {
+    "home": "/", "menu": "Main menu", "skip": "Skip to content", "app": "The app",
+    "features": "Features", "guide": "How to pray", "pricing": "Pricing", "story": "Our story",
+    "support": "Support", "download": "Download free", "audio": "Guided audio",
+    "tagline": "A Catholic Rosary app for iPhone and Android.",
+    "language": "Español", "other": "es", "switchUrl": "/es/", "explore": "Explore",
+    "roadmap": "Roadmap", "faq": "Common questions", "contact": "Contact support",
+    "tickets": "My tickets", "delete": "Delete account", "privacy": "Privacy policy",
+    "operator": "Operated by Sam Warburton, trading as Mercian Digital."
+  },
+  "es": {
+    "home": "/es/", "menu": "Menú principal", "skip": "Ir al contenido", "app": "La aplicación",
+    "features": "Funciones", "guide": "Cómo rezar", "pricing": "Precios", "story": "Nuestra historia",
+    "support": "Soporte", "download": "Descarga gratis", "audio": "Audio guiado",
+    "tagline": "Una aplicación católica del Rosario para iPhone y Android.",
+    "language": "English", "other": "en", "switchUrl": "/", "explore": "Explora",
+    "roadmap": "Hoja de ruta", "faq": "Preguntas frecuentes", "contact": "Contactar con soporte",
+    "tickets": "Mis solicitudes", "delete": "Eliminar cuenta", "privacy": "Privacidad",
+    "operator": "Sam Warburton opera Beadlight bajo el nombre de Mercian Digital."
+  }
+}
