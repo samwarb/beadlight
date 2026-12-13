@@ -1,8 +1,6 @@
 (function () {
   const root = document.documentElement.dataset.siteRoot || ".";
   const isSpanish = document.documentElement.lang === "es";
-  const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let revealObserver = null;
 
   function ready(callback) {
     if (document.readyState === "loading") {
@@ -149,6 +147,7 @@
 
     if (!header || !toggle || !nav) return;
 
+    header.classList.add("has-menu");
     function setOpen(isOpen) {
       header.classList.toggle("is-menu-open", isOpen);
       document.body.classList.toggle("is-menu-open", isOpen);
@@ -164,7 +163,10 @@
     });
 
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape" && header.classList.contains("is-menu-open")) {
+        setOpen(false);
+        toggle.focus();
+      }
     });
 
     document.addEventListener("click", (event) => {
@@ -217,98 +219,6 @@
     });
   }
 
-  function initScrollAnimations() {
-    if (motionQuery.matches) return;
-
-    const selectors = [
-      ".trust-strip",
-      ".problem-section .section-heading",
-      ".problem-copy > *",
-      ".feature-story",
-      ".steps-path",
-      ".steps-path li",
-      ".guided-grid > *",
-      ".founder-section > *",
-      ".pricing-card",
-      ".faq-list details",
-      ".roadmap-home > *",
-      ".roadmap-preview-card",
-      ".final-cta > *",
-      ".support-hero > *",
-      ".support-form-card",
-      ".support-info-card",
-      ".roadmap-hero > *",
-      ".roadmap-filter-panel",
-      ".roadmap-summary-card",
-      ".roadmap-status-group",
-      ".roadmap-feedback-card",
-      ".article-hero > *",
-      ".article-content > *",
-      ".legal-content > *"
-    ];
-
-    const elements = uniqueElements(selectors.flatMap((selector) => Array.from(document.querySelectorAll(selector))));
-    if (!elements.length) return;
-
-    if ("IntersectionObserver" in window) {
-      revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("is-visible");
-          revealObserver.unobserve(entry.target);
-        });
-      }, {
-        rootMargin: "0px 0px -12% 0px",
-        threshold: 0.12
-      });
-    }
-
-    prepareRevealItems(elements);
-    document.body.classList.add("is-reveal-ready");
-  }
-
-  function prepareRevealItems(elements) {
-    if (motionQuery.matches) return;
-
-    uniqueElements(Array.from(elements)).forEach((element, index) => {
-      if (element.classList.contains("reveal-item")) return;
-
-      element.classList.add("reveal-item");
-      element.style.setProperty("--reveal-delay", `${Math.min((index % 5) * 70, 280)}ms`);
-
-      if (revealObserver) {
-        revealObserver.observe(element);
-        return;
-      }
-
-      element.classList.add("is-visible");
-    });
-  }
-
-  function uniqueElements(elements) {
-    return Array.from(new Set(elements)).filter((element) => element instanceof HTMLElement);
-  }
-
-  function initButtonMotion() {
-    if (motionQuery.matches) return;
-
-    document.addEventListener("pointerdown", (event) => {
-      const target = event.target.closest(".primary-button, .secondary-button, .nav-pill, .mobile-download-bar, .menu-toggle");
-      if (!target) return;
-
-      const rect = target.getBoundingClientRect();
-      const ripple = document.createElement("span");
-      ripple.className = "button-ripple";
-      ripple.style.setProperty("--ripple-x", `${event.clientX - rect.left}px`);
-      ripple.style.setProperty("--ripple-y", `${event.clientY - rect.top}px`);
-      target.append(ripple);
-
-      window.setTimeout(() => {
-        ripple.remove();
-      }, 720);
-    });
-  }
-
   async function initRoadmapPreview() {
     const mount = document.getElementById("homepageRoadmapPreview");
     if (!mount) return;
@@ -331,9 +241,9 @@
           apikey: config.anonKey,
           Authorization: `Bearer ${config.anonKey}`
         }
-      });
+      }).catch(() => null);
 
-      if (response.ok) {
+      if (response?.ok) {
         return normalizeRoadmapItems(await response.json());
       }
     }
@@ -383,7 +293,6 @@
       </article>
     `).join("");
 
-    prepareRevealItems(mount.querySelectorAll(".roadmap-preview-card"));
   }
 
   function statusLabel(value) {
@@ -421,8 +330,6 @@
     initMenu();
     initDailyMystery();
     initFaqTracking();
-    initScrollAnimations();
-    initButtonMotion();
     initRoadmapPreview();
   });
 }());

@@ -65,7 +65,7 @@
       button.remove();
       init();
     });
-    document.body.appendChild(button);
+    (document.querySelector('[data-consent-slot]') || document.body).appendChild(button);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { init(); if (getConsent()) addSettingsButton(); });

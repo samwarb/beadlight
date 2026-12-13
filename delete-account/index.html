@@ -1,3 +1,7 @@
+---
+layout: null
+lang: en
+---
 <!doctype html>
 <html lang="en" data-site-root="..">
 <head>
@@ -17,46 +21,14 @@
   <meta name="twitter:title" content="Delete Your Beadlight Account">
   <meta name="twitter:description" content="Request deletion of your Beadlight account and associated app data.">
   <meta name="twitter:image" content="https://beadlight.app/assets/app-preview.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../marketing.css">
   <link rel="icon" href="../assets/beadlight-icon-v14-192.png">
   <link rel="apple-touch-icon" href="../assets/beadlight-icon-v14-192.png">
   <link rel="manifest" href="../site.webmanifest">
+  {% include brand-head.html %}
 </head>
-
-<body class="marketing-page legal-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header marketing-header" data-site-header>
-    <a class="brand" href="../" aria-label="Beadlight home">
-      <img src="../assets/beadlight-icon-v14-192.png" alt="" width="50" height="50">
-      <span>
-        <strong>Beadlight</strong>
-        <small>Rosary prayer companion</small>
-      </span>
-    </a>
-
-    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-      <a href="../#features">Features</a>
-      <a href="../#guided-audio">Guided Audio</a>
-      <a href="../#pricing">Pricing</a>
-      <a href="../#story">Our Story</a>
-      <a href="../support/" data-analytics-event="support_navigation">Support</a>
-      <a href="../blog/">Blog</a>
-    </nav>
-
-    <div class="header-actions">
-      <a class="nav-pill" href="../download/" data-analytics-event="download_click">Download free</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-menu-toggle>
-        <span>Menu</span>
-      </button>
-    </div>
-  </header>
-
-  <main class="section-shell" id="main">
+<body class="legal-page">
+  {% include masthead.html %}
+  <main class="wrap section-shell" id="main">
     <section class="roadmap-hero">
       <p class="eyebrow">Account deletion</p>
       <h1>Delete your Beadlight account</h1>
@@ -66,8 +38,14 @@
       </p>
     </section>
 
-    <section class="admin-panel legal-content">
-      <h2>How to request account deletion</h2>
+    <div class="reading-layout"><nav class="contents" aria-label="On this page"><p class="eyebrow">On this page</p>
+<a href="#how-to-request-account-deletion">How to request account deletion</a>
+<a href="#what-is-deleted">What is deleted</a>
+<a href="#what-may-be-retained">What may be retained</a>
+<a href="#subscriptions">Subscriptions</a>
+<a href="#timing">Timing</a></nav>
+    <section class="legal-content">
+      <h2 id="how-to-request-account-deletion">How to request account deletion</h2>
 
       <p>
         To request deletion of your Beadlight account, email
@@ -85,14 +63,14 @@
         <a class="primary-button" href="mailto:support@merciandigital.co.uk?subject=Beadlight%20account%20deletion%20request">Email deletion request</a>
       </p>
 
-      <h2>What is deleted</h2>
+      <h2 id="what-is-deleted">What is deleted</h2>
 
       <p>
         We delete your Beadlight account and Beadlight-owned cloud data linked to that account,
         including account-linked prayer journey records where applicable.
       </p>
 
-      <h2>What may be retained</h2>
+      <h2 id="what-may-be-retained">What may be retained</h2>
 
       <p>
         We may retain limited records when required for security, fraud prevention, purchase
@@ -101,50 +79,21 @@
         not be identifiable for individual deletion.
       </p>
 
-      <h2>Subscriptions</h2>
+      <h2 id="subscriptions">Subscriptions</h2>
 
       <p>
         Account deletion does not cancel App Store subscriptions. Please manage active
         subscriptions through your App Store subscription settings.
       </p>
 
-      <h2>Timing</h2>
+      <h2 id="timing">Timing</h2>
 
       <p>
         We aim to review deletion requests as soon as reasonably possible, normally within 30 days.
       </p>
     </section>
-  </main>
-
-  <div class="dailyshipped-badge">
-    <a href="https://dailyshipped.com/startup/beadlight?ref=badge"><img src="https://dailyshipped.com/badge/beadlight" alt="Featured on Daily Shipped" width="230" height="56"></a>
   </div>
-
-  <footer class="site-footer">
-    <div class="footer-brand">
-      <a class="brand" href="../" aria-label="Beadlight home">
-        <img src="../assets/beadlight-icon-v14-192.png" alt="" width="44" height="44">
-        <span><strong>Beadlight</strong></span>
-      </a>
-      <p>Beadlight handles the sequence, so you can focus on the prayer.</p>
-    </div>
-
-    <nav aria-label="Footer navigation">
-      <a href="../#features">Features</a>
-      <a href="../#pricing">Pricing</a>
-      <a href="../#story">Our Story</a>
-      <a href="../privacy/">Privacy</a>
-      <a href="../support/" data-analytics-event="support_navigation">Support</a>
-      <a href="../roadmap/" data-analytics-event="roadmap_navigation">Roadmap</a>
-      <a href="../blog/">Blog</a>
-      <a href="../how-to-pray-the-rosary/">How to Pray the Rosary</a>
-      <a href="../download/" data-analytics-event="download_click">Download the app</a>
-    </nav>
-
-    <p class="copyright">&copy; 2026 Beadlight. Beadlight is operated by Sam Warburton, trading as Mercian Digital.</p>
-  </footer>
-
-  <a class="mobile-download-bar" href="../download/" data-analytics-event="download_click">Download Beadlight free</a>
-  <script src="../site.js" defer></script>
+  </main>
+  {% include footer.html %}
 </body>
 </html>

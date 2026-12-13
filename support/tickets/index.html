@@ -1,3 +1,7 @@
+---
+layout: null
+lang: en
+---
 <!doctype html>
 <html lang="en" data-site-root="../..">
 <head>
@@ -7,41 +11,15 @@
   <meta name="description" content="View and reply to your Beadlight support tickets securely.">
   <link rel="canonical" href="https://beadlight.app/support/tickets/">
   <link rel="icon" href="../../assets/beadlight-icon-v14-192.png">
-  <link rel="stylesheet" href="../../styles.css">
-  <link rel="stylesheet" href="../../marketing.css">
-  <style>
-    .portal-wrap{max-width:900px;margin:2rem auto 5rem;padding:0 1.25rem}
-    .portal-panel{background:#fffdf9;border:1px solid #e5d7bc;border-radius:18px;padding:1.5rem;margin:1rem 0;color:#24222a}
-    .portal-panel h2{margin:0 0 .65rem}.portal-panel p{line-height:1.65}
-    .portal-panel label{display:block;font-weight:600;margin:1rem 0 .4rem}
-    .portal-panel input,.portal-panel textarea{width:100%;box-sizing:border-box;padding:.85rem;border:1px solid #b5a58f;border-radius:10px;font:inherit}
-    .portal-panel textarea{min-height:110px}
-    .portal-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1rem}
-    .portal-actions button{cursor:pointer;border-radius:9px;padding:.75rem 1rem;border:1px solid #6b5637;background:#5c452d;color:white}
-    .portal-actions button.secondary{background:#fff;color:#3c3023}
-    .portal-actions button:disabled{opacity:.5;cursor:not-allowed}
-    .portal-status{margin-top:.75rem;min-height:1.5rem}
-    .portal-status.error{color:#9b2727}
-    .ticket-choice{width:100%;background:#fff;border:1px solid #ddd0bc;border-radius:12px;padding:1rem;text-align:left;cursor:pointer;margin:.55rem 0}
-    .ticket-choice:hover,.ticket-choice:focus{border-color:#8b6f42}
-    .ticket-choice strong{display:block;margin-bottom:.3rem}
-    .ticket-choice small{color:#645c52}
-    .portal-message{background:#fff;border:1px solid #e6dbc7;border-radius:12px;padding:1rem;margin:.8rem 0;overflow-wrap:anywhere;white-space:pre-wrap}
-    .portal-message.outbound{background:#fdf3de}
-    .portal-message small{display:block;color:#655e56;margin-bottom:.55rem}
-    .portal-hidden{display:none!important}
-    a{overflow-wrap:anywhere}
-  </style>
+  {% include brand-head.html %}
 </head>
-<body class="marketing-page support-public-page">
-<header class="site-header marketing-header">
-  <a class="brand" href="../../"><img src="../../assets/beadlight-icon-v14-192.png" alt="" width="50" height="50"><span><strong>Beadlight</strong><small>Rosary prayer companion</small></span></a>
-  <nav class="site-nav" aria-label="Support navigation"><a href="../">Contact support</a><a href="../../privacy/">Privacy</a></nav>
-</header>
-<main class="portal-wrap" id="main">
-  <p class="eyebrow">Beadlight Support</p>
+<body class="support-public-page">
+  {% include masthead.html %}
+  <main class="wrap portal-wrap" id="main">
+  <header class="support-hero"><p class="eyebrow">Beadlight Support</p>
   <h1>My support tickets</h1>
-  <p>Access conversations with Beadlight Support, even when notification emails are delayed or undeliverable. Only tickets linked to your verified email address will appear.</p>
+  <p class="lead">Access conversations with Beadlight Support, even when notification emails are delayed or undeliverable. Only tickets linked to your verified email address will appear.</p>
+  </header>
   <section class="portal-panel" id="portalSignIn">
     <h2>Verify your email</h2>
     <p>We'll send a secure sign-in link. Opening it confirms you can receive email at this address and gives you access to your tickets. If you don't already have an account, this creates a free support sign-in; it does not change your Premium subscription.</p>
@@ -75,10 +53,10 @@
     </div>
   </section>
 </main>
-<footer class="site-footer"><p class="copyright">&copy; 2026 Beadlight · <a href="../">Support</a> · <a href="../../privacy/">Privacy</a></p></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="../../supabase-config.js"></script>
-<script>
+  {% include footer.html %}
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../../supabase-config.js"></script>
+  <script>
 (() => {
   const config = window.BEADLIGHT_SUPABASE || {};
   const $ = id => document.getElementById(id);

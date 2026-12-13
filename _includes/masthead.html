@@ -1,0 +1,28 @@
+{% assign home = "/" %}
+{% assign spanish = false %}
+{% if page.lang == "es" %}
+  {% assign spanish = true %}
+  {% assign home = "/es/" %}
+{% endif %}
+<a class="skip-link" href="#main">{% if spanish %}Ir al contenido{% else %}Skip to content{% endif %}</a>
+  <header class="mast" data-site-header>
+      <div class="wrap mast-row">
+        <a class="wordmark" href="{{ home }}"><img src="/assets/astra/beadlight.svg" width="38" height="44" alt="">Beadlight</a>
+        <nav class="main-nav" id="siteNav" aria-label="{% if spanish %}Menú principal{% else %}Main menu{% endif %}">
+          <a href="{{ home }}#features">{% if spanish %}Funciones{% else %}Features{% endif %}</a>
+          <a href="/how-to-pray-the-rosary/">{% if spanish %}Cómo rezar{% else %}How to pray{% endif %}</a>
+          <a href="{{ home }}#story">{% if spanish %}Historia{% else %}Our story{% endif %}</a>
+          <a href="{{ home }}#pricing">{% if spanish %}Precios{% else %}Pricing{% endif %}</a>
+          <a href="/blog/">{% if spanish %}Diario{% else %}Journal{% endif %}</a>
+          <a href="{{ home }}support/" data-analytics-event="support_navigation">{% if spanish %}Ayuda{% else %}Support{% endif %}</a>
+        </nav>
+        <div class="header-actions">
+          <button id="appearance" type="button" aria-label="{% if spanish %}Modo oscuro{% else %}Dark mode{% endif %}" aria-pressed="false" title="{% if spanish %}Cambiar a modo oscuro{% else %}Switch to dark mode{% endif %}">
+            <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.4A8.9 8.9 0 0 1 9.7 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+            <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          </button>
+          {% unless include.download %}<a class="primary-button get-app" href="{{ home }}download/" data-analytics-event="download_click"><span>{% if spanish %}Descarga<span class="free-label"> gratis</span>{% else %}Download<span class="free-label"> free</span>{% endif %}</span></a>{% endunless %}
+          <button class="menu-toggle" type="button" aria-label="{% if spanish %}Menú principal{% else %}Main menu{% endif %}" aria-expanded="false" aria-controls="siteNav" data-menu-toggle></button>
+        </div>
+      </div>
+    </header>

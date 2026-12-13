@@ -1,488 +1,317 @@
+---
+layout: null
+lang: en
+---
 <!doctype html>
-<html lang="en" data-site-root=".">
+<html lang="en" data-site-root="" data-privacy-path="/privacy/">
 <head>
-<script src="cookie-consent.js"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="dailyshipped-verification" content="a3e6ea55b886dea18f51627f4a35edd7" />
-  <title>Beadlight - A Calmer Way to Pray the Rosary</title>
-  <meta name="description" content="Follow every mystery, prayer and bead with Beadlight, a peaceful Rosary app with guided audio, hands-free prayer and simple bead-by-bead guidance.">
+  <meta name="dailyshipped-verification" content="a3e6ea55b886dea18f51627f4a35edd7">
+  <title>Beadlight | Pray the Rosary, bead by bead</title>
+  <meta name="description" content="Pray the Catholic Rosary with Beadlight for iPhone and Android. Follow each prayer for free, see today’s mysteries or listen to guided audio with Premium.">
   <link rel="canonical" href="https://beadlight.app/">
-
+  <link rel="alternate" hreflang="en" href="https://beadlight.app/">
+  <link rel="alternate" hreflang="es" href="https://beadlight.app/es/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Beadlight">
-  <meta property="og:title" content="Beadlight - A Calmer Way to Pray the Rosary">
-  <meta property="og:description" content="A peaceful Catholic Rosary app with guided audio, hands-free prayer and simple bead-by-bead guidance.">
+  <meta property="og:title" content="Beadlight | Pray the Rosary, bead by bead">
+  <meta property="og:description" content="Pray the Catholic Rosary with Beadlight for iPhone and Android. Follow each prayer for free, see today’s mysteries or listen to guided audio with Premium.">
   <meta property="og:url" content="https://beadlight.app/">
-  <meta property="og:image" content="https://beadlight.app/assets/app-preview.png">
-
+  <meta property="og:image" content="https://beadlight.app/assets/astra/chapel.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Beadlight - A Calmer Way to Pray the Rosary">
-  <meta name="twitter:description" content="Follow every mystery, prayer and bead with Beadlight.">
-  <meta name="twitter:image" content="https://beadlight.app/assets/app-preview.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="marketing.css">
-  <link rel="icon" href="assets/beadlight-icon-v14-192.png">
-  <link rel="apple-touch-icon" href="assets/beadlight-icon-v14-192.png">
-  <link rel="manifest" href="site.webmanifest">
+  <meta name="twitter:title" content="Beadlight | Pray the Rosary, bead by bead">
+  <meta name="twitter:description" content="Pray the Catholic Rosary with Beadlight for iPhone and Android. Follow each prayer for free, see today’s mysteries or listen to guided audio with Premium.">
+  <meta name="twitter:image" content="https://beadlight.app/assets/astra/chapel.webp">
+  <link rel="icon" href="/assets/beadlight-icon-v14-192.png">
+  <link rel="apple-touch-icon" href="/assets/beadlight-icon-v14-192.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script src="/cookie-consent.js"></script>
+  {% include brand-head.html %}
+  <link rel="stylesheet" href="/assets/astra/session.css">
 </head>
-
-<body class="marketing-page home-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header marketing-header" data-site-header>
-    <a class="brand" href="./" aria-label="Beadlight home">
-      <img src="assets/beadlight-icon-v14-192.png" alt="" width="50" height="50">
-      <span>
-        <strong>Beadlight</strong>
-        <small>Rosary prayer companion</small>
-      </span>
-    </a>
-
-    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-      <a href="#features">Features</a>
-      <a href="#guided-audio">Guided Audio</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#story">Our Story</a>
-      <a href="./support/" data-analytics-event="support_navigation">Support</a>
-      <a href="./blog/">Blog</a>
-    </nav>
-
-    <div class="header-actions">
-      <a class="nav-pill" href="./download/" data-analytics-event="download_click">Download free</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-menu-toggle>
-        <span>Menu</span>
+<body class="home-page">
+  {% include masthead.html %}
+  <main id="main">
+    <div class="cover">
+      <div class="panorama" aria-hidden="true"></div>
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="invitation">
+          <p class="eyebrow">A Catholic Rosary app</p>
+          <h1 id="hero-title">Pray the Rosary,<br><em>bead by bead.</em></h1>
+          <p class="intro">Follow the prayers on screen or listen along. Beadlight keeps your place from the first bead to the last.</p>
+          <div class="store-links badges">
+  <a href="https://apps.apple.com/gb/app/beadlight-catholic-rosary/id6773049841" data-analytics-event="hero_download_click download_click">{% include apple.html %}</a>
+  <a href="https://play.google.com/store/apps/details?id=com.merciandigital.beadlight" data-analytics-event="hero_download_click download_click">{% include google.html %}</a>
+</div>
+          <button id="try" class="try" type="button" data-open-demo aria-haspopup="dialog"><span class="play-icon"></span>Try a decade</button>
+        </div>
+        <div class="showcase">
+          <div class="halo" aria-hidden="true"></div>
+          <button class="phone" type="button" data-open-demo aria-label="Try the interactive Rosary on iPhone" aria-haspopup="dialog">
+            <span class="glass">
+              <span class="island" aria-hidden="true"></span>
+              <img src="/assets/astra/rose.webp" width="840" height="1822" alt="Beadlight on iPhone with the Rose Gold rosary and the prayer panel open." fetchpriority="high">
+              <img class="dark-capture" src="/assets/astra/night.webp" width="520" height="1128" alt="The Glory Be with prayer text hidden in dark mode.">
+            </span>
+          </button>
+        </div>
+      </section>
+    </div>
+  <section class="week" aria-label="Mysteries by day">
+    <div class="wrap week-inner">
+      <div class="day-heading">
+        <svg viewBox="0 0 64 64" width="58" height="58" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M9 42h46M18 50h28M27 57h10M15 42a17 17 0 1 1 34 0M32 17V6M20 20l-5-9M11 29l-8-5m41-4 5-9m4 18 8-5M32 41V30m-4 4h8"/>
+          </svg>
+        <div aria-live="polite" aria-atomic="true">
+          <p class="eyebrow" id="day-label">Today’s Rosary</p>
+          <h2 id="day-title">Daily mysteries</h2>
+        </div>
+      </div>
+      <div class="day-picker" role="group" aria-label="Choose a day"></div>
+      <button class="text-link" id="view-set" aria-expanded="false" aria-controls="mysteries">View mysteries <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
+    </div>
+    <div class="wrap mysteries" id="mysteries" hidden>
+      <ol id="five"></ol>
+      <button type="button" class="primary-button" data-open-demo>Pray the first decade</button>
+    </div>
+  </section>
+  <section class="wrap section features" id="features" aria-labelledby="feature-heading">
+    <div class="feature-visual">
+      <div class="arch"></div>
+      <button type="button" class="phone tour-screen" aria-label="Enlarge the iPhone screenshot" aria-haspopup="dialog">
+        <span class="glass">
+          <img data-view="guided-audio" src="/assets/astra/guided.webp" width="560" height="1218" alt="Guided Mode with Grace, Dom and hands-free prayer.">
+          <img data-view="bead" src="/assets/astra/prayer.webp" width="560" height="1218" alt="Glory Be, with the current bead marked in gold." hidden>
+          <img data-view="mystery" src="/assets/astra/intention.webp" width="520" height="1128" alt="Choosing an intention to carry through the Rosary." hidden>
+          <img data-view="styles" src="/assets/astra/palette.webp" width="840" height="1822" alt="Personalisation with seven rosary styles, from Classic to Rose Gold." hidden>
+        </span>
       </button>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero-section" aria-labelledby="hero-title">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Beadlight handles the sequence, so you can focus on the prayer.</p>
-          <h1 id="hero-title">Pray the Rosary without losing your place.</h1>
-          <p class="lead">
-            Beadlight gently guides you through every mystery, prayer and bead, helping you spend less time checking what comes next and more time present with God.
-          </p>
-
-          <div class="hero-actions">
-            <a class="primary-button" href="./download/" data-analytics-event="hero_download_click download_click">Download free</a>
-            <a class="secondary-button" href="#how-it-works" data-analytics-event="secondary_demo_click">Watch how it works</a>
-          </div>
-
-          <ul class="reassurance-list" aria-label="Beadlight reassurance">
-            <li>Free to begin</li>
-            <li>No adverts</li>
-            <li>Account optional</li>
-          </ul>
-        </div>
-
-        <div class="hero-product" aria-label="Beadlight app preview">
-          <div class="phone-stage">
-            <img class="hero-phone" src="assets/app-preview.png" width="970" height="1532" alt="Beadlight app screen showing mystery selection and a Start Rosary button" fetchpriority="high">
-
-            <div class="floating-card floating-card-today">
-              <span>Suggested today</span>
-              <strong data-daily-mystery>Traditional mystery</strong>
+    <div id="how-it-works">
+      <p class="eyebrow">Inside Beadlight</p>
+      <h2 id="feature-heading">Pray at your <em>own pace.</em></h2>
+      <div class="feature-list">
+        <details name="tour" id="guided-audio" open>
+          <summary>Listen to a guided Rosary</summary>
+          <p>Choose Grace or Dom to lead you in prayer. With Premium, the beads can move as each prayer ends, leaving your hands free to hold your own Rosary.</p>
+          <div class="sample">
+            <div class="sample-heading">
+              <span>Hail Mary</span>
+              <div role="group" aria-label="Sample voice" class="voice">
+                <button type="button" data-voice="grace" aria-pressed="true">Grace</button>
+                <button type="button" data-voice="dom" aria-pressed="false">Dom</button>
+              </div>
             </div>
-
-            <div class="floating-card floating-card-audio">
-              <span>Guided audio</span>
-              <strong>Voice, speed and background sounds</strong>
+            <div class="player">
+              <button type="button" id="sample-play" aria-label="Play Hail Mary"><span class="play-icon"></span></button>
+              <div class="track">
+                <canvas id="wave" aria-hidden="true"></canvas>
+                <input type="range" id="sample-seek" min="0" max="15" step="0.1" value="0" aria-label="Hail Mary playback position">
+              </div>
+              <time id="sample-time">0:15</time>
             </div>
-
-            <div class="floating-card floating-card-progress">
-              <span>Prayer progress</span>
-              <strong>Glory Be - 7 of 10</strong>
-            </div>
+            <div class="audio-error" role="status"></div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="trust-strip" aria-label="Product reassurance">
-      <ul>
-        <li>Complete Rosary guidance</li>
-        <li>Guided audio</li>
-        <li>Hands-free prayer</li>
-        <li>No advertising tracking</li>
-        <li>Light and dark mode</li>
-        <li>Available on iPhone and Android.</li>
-      </ul>
-    </section>
-
-    <section class="problem-section section-pad" aria-labelledby="problem-title">
-      <div class="section-kicker">Why it helps</div>
-      <div class="problem-grid">
-        <div>
-          <h2 id="problem-title">The Rosary should draw you into prayer&mdash;not make you worry about what comes next.</h2>
-        </div>
-
-        <div class="problem-copy">
-          <p>
-            Beadlight is made for the ordinary moments when prayer needs a little structure: when you lose your place, forget the next prayer, become distracted, or are still learning the rhythm of the Rosary.
-          </p>
-          <p>
-            It is also useful when you are returning to prayer, or when you want to pray while walking, resting or travelling.
-          </p>
-          <p class="section-closer">Beadlight handles the structure, so you can focus on the prayer.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature-walkthrough section-pad" id="features" aria-labelledby="features-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">Features</p>
-          <h2 id="features-title">A calmer way through every bead.</h2>
-        </div>
-        <p>Large, quiet controls and clear prayer flow keep the app supportive without pulling attention away from prayer.</p>
-      </div>
-
-      <article class="feature-story">
-        <div class="feature-media">
-          <img src="beadlight-screenshot-calm-guidance.jpeg" width="710" height="1536" loading="lazy" alt="Beadlight showing bead-by-bead Rosary guidance">
-        </div>
-        <div class="feature-copy">
-          <span class="feature-number">01</span>
-          <h3>Every prayer, in the right order</h3>
-          <p>Follow the complete Rosary bead by bead, including each mystery, decade and closing prayer.</p>
-        </div>
-      </article>
-
-      <article class="feature-story feature-story-reverse">
-        <div class="feature-media">
-          <img src="beadlight-screenshot-hands-free.jpeg" width="710" height="1536" loading="lazy" alt="Beadlight guided mode with voices, background sounds and hands-free prayer controls">
-        </div>
-        <div class="feature-copy">
-          <span class="feature-number">02</span>
-          <h3>Guided audio that moves with you</h3>
-          <p>Choose a voice, adjust the speed and let each prayer advance automatically.</p>
-        </div>
-      </article>
-
-      <article class="feature-story">
-        <div class="feature-media">
-          <img src="beadlight-screenshot-dark-mode.png" width="853" height="1844" loading="lazy" alt="Beadlight light and dark appearance screens">
-        </div>
-        <div class="feature-copy">
-          <span class="feature-number">03</span>
-          <h3>Peaceful at any hour</h3>
-          <p>Use light, dark or system appearance, with optional background sounds to create a calmer prayer environment.</p>
-        </div>
-      </article>
-
-      <article class="feature-story feature-story-reverse">
-        <div class="feature-media">
-          <img src="beadlight-screenshot-return-to-prayer.jpeg" width="710" height="1536" loading="lazy" alt="Beadlight encouraging users to return to prayer">
-        </div>
-        <div class="feature-copy">
-          <span class="feature-number">04</span>
-          <h3>Your prayer journey</h3>
-          <p>Keep track of completed prayers, Rosaries and personal consistency when signed in.</p>
-        </div>
-      </article>
-    </section>
-
-    <section class="how-section section-pad" id="how-it-works" aria-labelledby="how-title">
-      <div class="section-heading centered">
-        <p class="eyebrow">How it works</p>
-        <h2 id="how-title">Begin simply. Stay present.</h2>
-      </div>
-
-      <ol class="steps-path">
-        <li>
-          <span class="step-bead">1</span>
-          <h3>Choose your mystery</h3>
-          <p>Select a mystery or follow the traditional mystery for the day.</p>
-        </li>
-        <li>
-          <span class="step-bead">2</span>
-          <h3>Begin the Rosary</h3>
-          <p>Swipe manually, use the controls or start guided audio.</p>
-        </li>
-        <li>
-          <span class="step-bead">3</span>
-          <h3>Stay present</h3>
-          <p>Beadlight keeps your place and moves through the sequence with you.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section class="guided-section section-pad" id="guided-audio" aria-labelledby="guided-title">
-      <div class="guided-grid">
-        <div>
-          <p class="eyebrow">Guided Audio</p>
-          <h2 id="guided-title">Close your eyes. Keep walking. Continue praying.</h2>
-          <p>
-            Hands-free mode advances through the Rosary as each prayer finishes, giving you a peaceful guided experience without repeatedly touching the screen.
-          </p>
-        </div>
-
-        <div class="audio-panel" aria-label="Guided audio controls">
-          <div class="audio-control">
-            <span>Voice</span>
-            <strong>Choose the guide that helps you pray</strong>
-          </div>
-          <div class="audio-control">
-            <span>Speed</span>
-            <strong>Adjust the pace</strong>
-          </div>
-          <div class="audio-control">
-            <span>Controls</span>
-            <strong>Pause and resume</strong>
-          </div>
-          <div class="audio-control">
-            <span>Background</span>
-            <strong>Optional peaceful sounds</strong>
-          </div>
-          <div class="audio-control">
-            <span>Progression</span>
-            <strong>Automatic bead advance</strong>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="founder-section section-pad" id="story" aria-labelledby="founder-title">
-      <div class="founder-mark" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-      <div>
-        <p class="eyebrow">Our Story</p>
-        <h2 id="founder-title">Built to make the Rosary easier to begin&mdash;and easier to continue.</h2>
-        <p>
-          We decided to build Beadlight because the Rosary should feel easier to begin and easier to continue. It is not intended to replace a physical Rosary, but to provide gentle guidance whenever it is useful.
-        </p>
-      </div>
-    </section>
-
-    <section class="pricing-section section-pad" id="pricing" aria-labelledby="pricing-title">
-      <div class="section-heading centered">
-        <p class="eyebrow">Pricing</p>
-        <h2 id="pricing-title">Start free. Add guided audio if it helps.</h2>
-        <p>Subscriptions and purchases are managed through the App Store. No web checkout is used.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <article class="pricing-card">
-          <div>
-            <span class="plan-label">Free</span>
-            <h3>Complete Rosary guidance</h3>
-            <p class="price">Free</p>
-          </div>
-          <ul>
-            <li>Complete Rosary sequence</li>
-            <li>All four mysteries</li>
-            <li>Bead-by-bead navigation</li>
-            <li>Daily mystery guidance</li>
-            <li>Light and dark mode</li>
-            <li>Optional account</li>
-          </ul>
-          <a class="secondary-button" href="./download/" data-analytics-event="pricing_cta_click download_click">Continue with free features</a>
-        </article>
-
-        <article class="pricing-card pricing-card-featured">
-          <div>
-            <span class="plan-label">Premium</span>
-            <h3>Guided Audio Monthly</h3>
-            <p class="price">&pound;1.99 <span>/ month</span></p>
-            <p class="price-note">Listed on the UK App Store as an in-app purchase. Final billing terms are shown by the App Store before purchase.</p>
-          </div>
-          <ul>
-            <li>Everything in Free</li>
-            <li>Guided prayer audio</li>
-            <li>Hands-free progression</li>
-            <li>Multiple voices</li>
-            <li>Playback speed</li>
-            <li>Background sounds</li>
-            <li>Future premium prayer features</li>
-          </ul>
-          <a class="primary-button" href="./download/" data-analytics-event="pricing_cta_click download_click">Download Beadlight free</a>
-          <p class="store-note">Cancel anytime through your App Store subscription settings.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="faq-section section-pad" id="faq" aria-labelledby="faq-title">
-      <div class="section-heading centered">
-        <p class="eyebrow">FAQ</p>
-        <h2 id="faq-title">Questions before you begin.</h2>
-      </div>
-
-      <div class="faq-list">
-        <details>
-          <summary>Is Beadlight free?</summary>
-          <p>Yes. The core Rosary experience is free to begin, including the complete Rosary sequence, mysteries and bead-by-bead guidance. Guided Audio is an optional in-app purchase.</p>
         </details>
-        <details>
-          <summary>Do I need to create an account?</summary>
-          <p>No. Beadlight can be used without an account. If you sign in, Beadlight may save your prayer journey so you can see personal streaks, totals and progress.</p>
+        <details name="tour" id="bead">
+          <summary>Keep your place</summary>
+          <p>Swipe up after each prayer. A gold bead marks your place. Tap the eye to hide the words when you know them by heart.</p>
+          <button class="text-link" type="button" data-open-demo>Try a decade</button>
         </details>
-        <details>
-          <summary>Is Beadlight an official Catholic Church app?</summary>
-          <p>No. Beadlight is an independent Catholic Rosary app. It is not an official app of the Catholic Church.</p>
+        <details name="tour" id="mystery">
+          <summary>Pray for someone</summary>
+          <p>Choose today’s mysteries or pick another set. Add the name of someone on your mind and carry that intention through all five decades.</p>
         </details>
-        <details>
-          <summary>Can I use a physical Rosary with Beadlight?</summary>
-          <p>Yes. Beadlight is not intended to replace a physical Rosary. It can provide gentle guidance alongside physical beads whenever that is useful.</p>
-        </details>
-        <details>
-          <summary>Does Beadlight listen to or record my prayers?</summary>
-          <p>No. Beadlight does not record your voice, listen to your prayers or access your microphone for prayer tracking.</p>
-        </details>
-        <details>
-          <summary>Which mysteries are included?</summary>
-          <p>Beadlight includes the Joyful, Luminous, Sorrowful and Glorious Mysteries.</p>
-        </details>
-        <details>
-          <summary>Can I use guided audio without looking at the screen?</summary>
-          <p>Yes. Guided Audio and hands-free progression are designed to help you continue praying without repeatedly touching the screen.</p>
-        </details>
-        <details>
-          <summary>How do I cancel my subscription?</summary>
-          <p>Manage or cancel subscriptions through your App Store subscription settings. Account deletion does not automatically cancel an App Store subscription.</p>
-        </details>
-        <details>
-          <summary>Is Beadlight available on Android?</summary>
-          <p>Yes. Beadlight is available on the App Store for iPhone and Google Play for Android.</p>
-        </details>
-        <details>
-          <summary>How can I request a feature?</summary>
-          <p>Send a feature request through the support page, or review the public roadmap to see what is already planned or under consideration.</p>
+        <details name="tour" id="styles">
+          <summary>Choose your beads</summary>
+          <p>Start with the classic Rosary or try a Premium style, from wooden beads to rose gold. Switch to dark mode for evening prayer.</p>
+          <button class="text-link" type="button" data-open-demo="styles">Explore the styles</button>
         </details>
       </div>
-    </section>
-
-    <section class="roadmap-home section-pad" aria-labelledby="roadmap-preview-title">
-      <div>
-        <p class="eyebrow">Roadmap</p>
-        <h2 id="roadmap-preview-title">See what is being shaped next.</h2>
-        <p>The homepage preview reads from the same public roadmap source used by the full roadmap page.</p>
-        <a class="secondary-button" href="./roadmap/" data-analytics-event="roadmap_navigation">View roadmap</a>
-      </div>
-      <div class="roadmap-preview-list" id="homepageRoadmapPreview" aria-live="polite">
-        <div class="empty-state">Loading roadmap...</div>
-      </div>
-    </section>
-
-    <section class="final-cta section-pad" aria-labelledby="final-cta-title">
-      <div>
-        <p class="eyebrow">Start today</p>
-        <h2 id="final-cta-title">Make space for the Rosary today.</h2>
-        <p>Let Beadlight guide the sequence while you focus on prayer.</p>
-        <ul class="reassurance-list">
-          <li>iPhone and Android</li>
-          <li>Free to begin</li>
-          <li>No adverts</li>
-        </ul>
-      </div>
-      <a class="primary-button" href="./download/" data-analytics-event="download_click">Download Beadlight free</a>
-    </section>
-  </main>
-
-  <div class="dailyshipped-badge">
-    <a href="https://dailyshipped.com/startup/beadlight?ref=badge"><img src="https://dailyshipped.com/badge/beadlight" alt="Featured on Daily Shipped" width="230" height="56"></a>
-  </div>
-
-  <footer class="site-footer marketing-footer">
-    <div class="footer-brand">
-      <a class="brand" href="./" aria-label="Beadlight home">
-        <img src="assets/beadlight-icon-v14-192.png" alt="" width="44" height="44">
-        <span><strong>Beadlight</strong></span>
-      </a>
-      <p>Beadlight handles the sequence, so you can focus on the prayer.</p>
+      <a class="text-link guide" href="/how-to-pray-the-rosary/" data-analytics-event="secondary_demo_click">Learn how to pray the Rosary</a>
     </div>
+  </section>
+  <section id="story" class="story">
+    <img src="/assets/astra/rosary.webp" alt="A wooden Rosary resting on a windowsill overlooking the sea." width="1600" height="900" loading="lazy">
+    <div class="story-copy">
+      <p class="eyebrow">Our story</p>
+      <h2>Was that the seventh Hail Mary <em>or the eighth?</em></h2>
+      <p>When you’re learning the Rosary, it’s easy to spend half a decade counting. And even when you know every word, your mind can wander.</p>
+      <p>We made Beadlight to keep count and put the next prayer in front of you. That leaves you free to think about the mystery, or the person you’re praying for.</p>
+      <a class="text-link" href="/blog/">Read the Beadlight journal</a>
+    </div>
+  </section>
+  <section class="wrap section pricing" id="pricing">
+    <div>
+      <p class="eyebrow">Pricing</p>
+      <h2>The full Rosary<br> is <em>free.</em></h2>
+      <p>Pray on iPhone or Android without adverts or an account.</p>
+      <a class="primary-button" href="/download/" data-analytics-event="pricing_cta_click download_click">Download free</a>
+    </div>
+    <div class="plans">
+      <dl>
+        <div><dt>Free <span>£0</span></dt><dd>All four sets of mysteries, every prayer, bead-by-bead guidance and light and dark modes. Sign in if you’d like to save your prayer history.</dd></div>
+        <div><dt>Premium <span>£1.99 a month</span></dt><dd>Everything in Free, plus guided audio, hands-free prayer, a choice of voices and speeds, background sounds and extra rosary styles.</dd></div>
+      </dl>
+      <p class="price-note">UK monthly price. See your app store for local plans and prices.</p>
+    </div>
+  </section>
+  <section class="wrap section questions" id="faq">
+      <div>
+        <p class="eyebrow">Support</p>
+        <h2>Common questions</h2>
+        <a class="text-link" href="/support/" data-analytics-event="support_navigation">Contact support </a>
+      </div>
+      <div class="faq-list">
 
-    <nav aria-label="Footer navigation">
-      <a href="#features">Features</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#story">Our Story</a>
-      <a href="./support/" data-analytics-event="support_navigation">Support</a>
-      <a href="./roadmap/" data-analytics-event="roadmap_navigation">Roadmap</a>
-      <a href="./blog/">Blog</a>
-      <a href="./privacy/">Privacy</a>
-      <a href="./how-to-pray-the-rosary/">How to Pray the Rosary</a>
-      <a href="./download/" data-analytics-event="download_click">Download the app</a>
-    </nav>
+        <details><summary>Is Beadlight free?</summary><p>Yes. You can pray the entire Rosary for free on iPhone and Android. Guided audio is an optional subscription.</p></details>
 
-    <p class="copyright">&copy; 2026 Beadlight. Beadlight is operated by Sam Warburton, trading as Mercian Digital.</p>
-  </footer>
+        <details><summary>Do I need an account?</summary><p>No. Sign in only if you’d like to save and sync your prayer journey.</p></details>
 
-  <a class="mobile-download-bar" href="./download/" data-analytics-event="download_click">Download Beadlight free</a>
+        <details><summary>Can I pray with my own beads?</summary><p>Yes. You can read the prayers on screen or listen to guided audio with Premium while you hold your Rosary.</p></details>
 
+        <details><summary>Which mysteries are included?</summary><p>The Joyful, Sorrowful, Glorious and Luminous Mysteries, with a suggestion for each day of the week.</p></details>
+
+        <details><summary>Does Beadlight record my prayers?</summary><p>No. Beadlight does not listen to you or use your microphone to count prayers.</p></details>
+
+        <details><summary>Is this an official Church app?</summary><p>Beadlight is an independent Catholic app. It has no official affiliation with the Catholic Church.</p></details>
+
+        <details><summary>How do I cancel Premium?</summary><p>Open Subscriptions in the Apple App Store or Google Play account you used to pay. Select Beadlight and cancel there. Deleting your Beadlight account won’t cancel the subscription.</p></details>
+
+        <details><summary>Can I suggest a feature?</summary><p>Yes. Choose Feature request on the support form. You can see what’s planned on the public roadmap.</p></details>
+
+      </div>
+    </section>
+    {% include roadmap-preview.html %}
+  </main>
+  {% include footer.html %}
+  <dialog id="zoom" aria-label="iPhone screenshot">
+    <form method="dialog"><button aria-label="Close screenshot" class="close-shot">×</button></form>
+    <img alt="">
+  </dialog>
+  <dialog id="session" aria-label="Try a decade" aria-describedby="session-help">
+  <div class="session-layout">
+    <header class="session-header">
+      <div><strong>Beadlight</strong><span>Decade preview</span></div>
+      <button type="button" data-sheet="mystery-panel" aria-label="Choose mysteries" title="Choose mysteries">
+        <svg viewBox="0 0 24 24"><path d="M5 18V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12v-4M10 7h5m-5 4h4"/></svg>
+      </button>
+      <button type="button" id="restart" aria-label="Restart decade" title="Restart">
+        <svg viewBox="0 0 24 24"><path d="M10 3 6 7l4 4M6 7h7a7 7 0 1 1-7 8"/></svg>
+      </button>
+      <button type="button" data-sheet="style-panel" aria-label="Choose rosary style" title="Personalisation">
+        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c5 0 0-6 4-6 3 0 5.5 0 5.5-4S17 3 12 3Z"/><circle cx="7" cy="12" r="1"/><circle cx="11" cy="8" r="1"/><circle cx="16" cy="9" r="1"/></svg>
+      </button>
+      <button id="close-session" aria-label="Close preview" type="button" autofocus><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </header>
+    <button type="button" id="beadfield" aria-label="Advance to next prayer">
+      <canvas id="decade-canvas" aria-hidden="true"></canvas>
+    </button>
+    <p id="session-help">Swipe up on the beads or tap Next.</p>
+    <div class="prayer-sheet">
+      <div class="prayer-header">
+        <div aria-live="polite" aria-atomic="true">
+          <div class="prayer-set"></div>
+          <h3 id="prayer-title"></h3>
+        </div>
+        <button type="button" id="read-mode" aria-label="Hide prayer text" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3.25"/><path class="slash" d="M3 3 21 21"/></svg>
+        </button>
+      </div>
+      <div id="words" tabindex="0"></div>
+      <div class="guided-strip">
+        <button type="button" class="listen" aria-label="Play guided prayer"><span class="play-icon"></span></button>
+        <button class="guided-options" type="button" data-sheet="sound-panel" aria-label="Guided Mode settings">
+          <span><strong>Guided Mode</strong><small id="audio-detail">Grace · Hands-free</small></span>
+          <svg viewBox="0 0 24 24"><path d="M3 7h8m5 0h5M3 17h3m5 0h10"/><circle cx="13.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/></svg>
+        </button>
+      </div>
+      <div class="audio-error" role="status"></div>
+      <div class="step-controls">
+        <button class="previous" type="button" aria-label="Previous prayer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
+        <span id="step-label"></span>
+        <button class="next" type="button"><span class="next-label">Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="finished" hidden>
+    <img src="/assets/astra/beadlight.svg" width="58" height="68" alt="">
+    <h3>Decade complete</h3>
+    <p></p>
+    <a href="/download/" class="primary-button">Download Beadlight</a>
+    <button type="button" id="again">Pray again</button>
+    <button type="button" id="finish">Done</button>
+  </div>
+</dialog>
+<dialog id="options" aria-labelledby="options-label">
+  <header>
+    <h3 id="options-label"></h3>
+    <button type="button" id="done-options">Done</button>
+  </header>
+  <div id="mystery-panel" data-title="Choose your mysteries" hidden>
+    <p>Choose a set to start its first decade.</p>
+    <div class="choices"></div>
+  </div>
+  <div id="style-panel" data-title="Personalisation" hidden>
+    <p>Choose a rosary style for this preview.</p>
+    <div class="choices"></div>
+  </div>
+  <div id="sound-panel" data-title="Guided Mode" hidden>
+    <h4>Guided voice</h4>
+    <div class="voice" role="group" aria-label="Guided voice">
+      <button type="button" data-voice="grace" aria-pressed="true">Grace</button>
+      <button type="button" data-voice="dom" aria-pressed="false">Dom</button>
+    </div>
+    <h4>Playback speed</h4>
+    <div class="voice" role="group" aria-label="Playback speed">
+      <button type="button" data-rate="0.85" aria-pressed="false">0.85×</button>
+      <button type="button" data-rate="1" aria-pressed="true">1×</button>
+      <button type="button" data-rate="1.15" aria-pressed="false">1.15×</button>
+    </div>
+    <label class="hands">Hands-free prayer <input type="checkbox" id="hands-free" checked></label>
+    <p>Move to the next bead when each prayer ends.</p>
+  </div>
+</dialog>
+
+  <audio id="audio" preload="none"></audio>
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
+    "@context":"https://schema.org",
+    "@graph":[
       {
-        "@type": "SoftwareApplication",
-        "name": "Beadlight",
-        "alternateName": "Beadlight: Catholic Rosary",
-        "applicationCategory": "LifestyleApplication",
-        "applicationSubCategory": "Catholic Rosary app",
-        "operatingSystem": "iOS, Android",
-        "url": "https://beadlight.app/",
-        "downloadUrl": "https://beadlight.app/download/",
-        "description": "Beadlight is a peaceful Catholic Rosary app with guided audio, hands-free prayer and simple bead-by-bead guidance.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "GBP",
-          "description": "Free core Rosary experience with optional in-app purchases."
-        },
-        "author": {
-          "@type": "Organization",
-          "name": "Beadlight"
-        }
+        "@type":"SoftwareApplication", "name":"Beadlight", "applicationCategory":"LifestyleApplication",
+        "operatingSystem":"iOS, Android", "url":"https://beadlight.app/",
+        "downloadUrl":"https://beadlight.app/download/",
+        "description":"Pray the Catholic Rosary with Beadlight for iPhone and Android. Follow each prayer for free, see today’s mysteries or listen to guided audio with Premium.",
+        "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is Beadlight free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The core Rosary experience is free to begin, including the complete Rosary sequence, mysteries and bead-by-bead guidance. Guided Audio is an optional in-app purchase."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need to create an account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Beadlight can be used without an account. If you sign in, Beadlight may save your prayer journey so you can see personal streaks, totals and progress."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Beadlight listen to or record my prayers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Beadlight does not record your voice, listen to your prayers or access your microphone for prayer tracking."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is Beadlight available on Android?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Beadlight is available on the App Store for iPhone and Google Play for Android."
-            }
-          }
+        "@type":"FAQPage","mainEntity":[
+
+          {"@type":"Question","name":"Is Beadlight free?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can pray the entire Rosary for free on iPhone and Android. Guided audio is an optional subscription."}},
+
+          {"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"No. Sign in only if you’d like to save and sync your prayer journey."}},
+
+          {"@type":"Question","name":"Can I pray with my own beads?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can read the prayers on screen or listen to guided audio with Premium while you hold your Rosary."}},
+
+          {"@type":"Question","name":"Which mysteries are included?","acceptedAnswer":{"@type":"Answer","text":"The Joyful, Sorrowful, Glorious and Luminous Mysteries, with a suggestion for each day of the week."}},
+
+          {"@type":"Question","name":"Does Beadlight record my prayers?","acceptedAnswer":{"@type":"Answer","text":"No. Beadlight does not listen to you or use your microphone to count prayers."}},
+
+          {"@type":"Question","name":"Is this an official Church app?","acceptedAnswer":{"@type":"Answer","text":"Beadlight is an independent Catholic app. It has no official affiliation with the Catholic Church."}},
+
+          {"@type":"Question","name":"How do I cancel Premium?","acceptedAnswer":{"@type":"Answer","text":"Open Subscriptions in the Apple App Store or Google Play account you used to pay. Select Beadlight and cancel there. Deleting your Beadlight account won’t cancel the subscription."}},
+
+          {"@type":"Question","name":"Can I suggest a feature?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose Feature request on the support form. You can see what’s planned on the public roadmap."}}
+
         ]
       }
     ]
   }
   </script>
-  <script src="supabase-config.js"></script>
-  <script src="site.js" defer></script>
+  <script src="/supabase-config.js"></script>
+  <script src="/assets/astra/rosary.js" defer></script>
 </body>
 </html>

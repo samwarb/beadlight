@@ -1,0 +1,38 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <div>
+        <a class="wordmark" href="{{ home }}"><img src="/assets/astra/beadlight.svg" width="38" height="44" alt="">Beadlight</a>
+        <p>{% if spanish %}Una aplicación católica del Rosario para iPhone y Android.{% else %}A Catholic Rosary app for iPhone and Android.{% endif %}</p>
+        {% if spanish %}<a href="/" lang="en">English</a>{% else %}<a href="/es/" lang="es">Español</a>{% endif %}
+      </div>
+      <div>
+        <strong>{% if spanish %}La aplicación{% else %}The app{% endif %}</strong>
+        <a href="{{ home }}#features">{% if spanish %}Funciones{% else %}Features{% endif %}</a>
+        <a href="{{ home }}#guided-audio">{% if spanish %}Audio guiado{% else %}Guided audio{% endif %}</a>
+        <a href="{{ home }}#pricing">{% if spanish %}Precios{% else %}Pricing{% endif %}</a>
+        <a href="{{ home }}download/" data-analytics-event="download_click">{% if spanish %}Descarga gratis{% else %}Download free{% endif %}</a>
+      </div>
+      <div>
+        <strong>{% if spanish %}Explora{% else %}Explore{% endif %}</strong>
+        <a href="/how-to-pray-the-rosary/">{% if spanish %}Cómo rezar{% else %}How to pray{% endif %}</a>
+        <a href="{{ home }}#story">{% if spanish %}Nuestra historia{% else %}Our story{% endif %}</a>
+        <a href="/blog/">{% if spanish %}Diario{% else %}Journal{% endif %}</a>
+        <a href="/roadmap/" data-analytics-event="roadmap_navigation">{% if spanish %}Hoja de ruta{% else %}Roadmap{% endif %}</a>
+      </div>
+      <div>
+        <strong>{% if spanish %}Ayuda{% else %}Support{% endif %}</strong>
+        <a href="{{ home }}#faq">{% if spanish %}Preguntas frecuentes{% else %}Common questions{% endif %}</a>
+        <a href="{{ home }}support/" data-analytics-event="support_navigation">{% if spanish %}Contacta con nosotros{% else %}Contact support{% endif %}</a>
+        <a href="/support/tickets/">{% if spanish %}Mis solicitudes{% else %}My tickets{% endif %}</a>
+        <a href="{{ home }}delete-account/">{% if spanish %}Eliminar cuenta{% else %}Delete account{% endif %}</a>
+      </div>
+    </div>
+    <div class="legal-links">
+      <span>© 2026 Beadlight. {% if spanish %}Gestionado por Sam Warburton bajo el nombre comercial Mercian Digital.{% else %}Operated by Sam Warburton, trading as Mercian Digital.{% endif %}</span>
+      <a href="{{ home }}privacy/">{% if spanish %}Política de privacidad{% else %}Privacy policy{% endif %}</a>
+      <span data-consent-slot></span>
+      <a href="https://dailyshipped.com/startup/beadlight?ref=badge">Daily Shipped</a>
+    </div>
+  </div>
+</footer>

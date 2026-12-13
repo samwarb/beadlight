@@ -1,0 +1,44 @@
+/* Keep signed-in workspace layouts, controls, states and service integrations. */
+:root {
+  --studio-ink:#0e243c; --studio-gold:#936321; --studio-paper:#fcf9f2;
+  --studio-serif:"EB Garamond",Georgia,serif; --studio-sans:"DM Sans",system-ui,sans-serif;
+  --ink:var(--studio-ink); --gold:#b28035; --muted:#444f5d;
+  --brand:var(--studio-ink); --surface:#fffdf9; --bg:var(--studio-paper);
+  --border:#dcd5c9; --line:#dcd5c9; --panel:#fffdf9; --shadow:0 6px 18px #0e243c0a;
+  color:var(--studio-ink); background:var(--studio-paper)
+}
+body[class^=studio-] { background:var(--studio-paper); color:var(--studio-ink); font:400 1rem/1.55 var(--studio-sans) }
+.studio-admin .page-glow { display:none }
+.studio-admin .brand img { width:32px; height:auto; border-radius:0; box-shadow:none }
+.studio-admin .brand span { font:600 2.12rem/1 var(--studio-serif); letter-spacing:-.05em }
+:is(.studio-admin,.studio-challenges) :is(h1,h2,h3),.studio-loading h1 {
+  font-family:var(--studio-serif); color:var(--studio-ink); font-weight:500; letter-spacing:-.035em; line-height:1.06
+}
+.studio-admin .admin-hero h1,.studio-challenges .top h1 { font-size:clamp(2.8rem,5vw,5rem); font-weight:400 }
+.studio-challenges .panel h2,.studio-admin .admin-login-panel h2 { font-size:2rem }
+:is(.studio-admin,.studio-challenges) :is(.eyebrow,.admin-kicker) { color:var(--studio-gold); font:700 .8rem/1.4 var(--studio-sans); text-transform:uppercase; letter-spacing:.15em }
+.studio-admin :is(.admin-panel,.admin-section-card),.studio-challenges .panel { background:var(--surface); border:1px solid var(--border); border-radius:16px; box-shadow:var(--shadow) }
+.studio-admin :is(.primary-button,.nav-pill,.admin-workspace-tab.is-active),.studio-challenges .signup-switch input:checked { background:var(--studio-ink); color:white; border-color:var(--studio-ink) }
+.studio-admin .admin-workspace-tab.is-active * { color:white }
+.studio-challenges .top .eyebrow { display:flex; align-items:center; gap:.75rem }
+.studio-challenges .top .eyebrow::before { content:""; display:inline-block; width:27px; height:32px; background:url("beadlight.svg") center/contain no-repeat }
+.studio-challenges .pill { background:#f1e9dc; color:#754d15 }
+.studio-admin input,.studio-admin select,.studio-admin textarea,.studio-challenges input,.studio-challenges select { font-family:var(--studio-sans) }
+.studio-loading { background:linear-gradient(var(--studio-paper) 35%,#fcf9f27a),url("chapel.webp") center bottom/cover }
+.studio-loading img { border-radius:0; box-shadow:none }
+.studio-blog #nc-root { font-family:var(--studio-sans); --color-primary:var(--studio-ink); --color-secondary:var(--studio-gold) }
+.studio-blog .studio-heading { padding:.85rem 5%; display:flex; justify-content:space-between; align-items:center; gap:12px; background:var(--studio-paper); border-bottom:1px solid var(--border) }
+.studio-heading a { display:flex; align-items:center; gap:10px; color:var(--studio-ink); font:600 1.1rem var(--studio-sans); text-decoration:none }
+.studio-heading a:first-child { font:600 1.95rem/1 var(--studio-serif); letter-spacing:-.045em }
+.studio-heading img { width:28px }
+.studio-blog #nc-root:not(:empty)~.studio-heading { display:none }
+@media(max-width:600px) {
+  .studio-admin .site-header { gap:1.2rem; flex-wrap:wrap; padding-inline:0 }
+  .studio-admin .site-header nav { flex-wrap:wrap }
+  .studio-admin .admin-grid { grid-template-columns:minmax(0,1fr) }
+  .studio-admin .admin-page,.studio-admin .site-header { width:calc(100% - 36px) }
+  .studio-challenges .panel { padding:18px }
+  .studio-challenges .shell { padding:20px 14px 42px }
+  .studio-challenges .fields { grid-template-columns:minmax(0,1fr) }
+  .studio-heading a:last-child { font-size:1rem }
+}

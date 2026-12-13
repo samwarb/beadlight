@@ -1,3 +1,7 @@
+---
+layout: null
+lang: en
+---
 <!doctype html>
 <html lang="en" data-site-root="..">
 <head>
@@ -17,56 +21,33 @@
   <meta name="twitter:title" content="How to Pray the Rosary">
   <meta name="twitter:description" content="A simple Catholic guide to praying the Rosary step by step.">
   <meta name="twitter:image" content="https://beadlight.app/assets/app-preview.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../marketing.css">
   <link rel="icon" href="../assets/beadlight-icon-v14-192.png">
   <link rel="apple-touch-icon" href="../assets/beadlight-icon-v14-192.png">
   <link rel="manifest" href="../site.webmanifest">
+  {% include brand-head.html %}
 </head>
-
-<body class="marketing-page article-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header marketing-header" data-site-header>
-    <a class="brand" href="../" aria-label="Beadlight home">
-      <img src="../assets/beadlight-icon-v14-192.png" alt="" width="50" height="50">
-      <span>
-        <strong>Beadlight</strong>
-        <small>Rosary prayer companion</small>
-      </span>
-    </a>
-
-    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-      <a href="../#features">Features</a>
-      <a href="../#guided-audio">Guided Audio</a>
-      <a href="../#pricing">Pricing</a>
-      <a href="../#story">Our Story</a>
-      <a href="../support/" data-analytics-event="support_navigation">Support</a>
-      <a href="../blog/">Blog</a>
-    </nav>
-
-    <div class="header-actions">
-      <a class="nav-pill" href="../download/" data-analytics-event="download_click">Download free</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-menu-toggle>
-        <span>Menu</span>
-      </button>
-    </div>
-  </header>
-
-  <main class="article-shell" id="main">
+<body class="article-page">
+  {% include masthead.html %}
+  <main class="wrap article-shell" id="main">
     <header class="article-hero">
       <p class="eyebrow">Rosary guide</p>
-      <h1>How to pray the Rosary</h1>
+      <h1>How to pray <em>the Rosary</em></h1>
       <p class="lead">
         The Rosary is a meditative Catholic prayer that reflects on the life of Jesus with Mary. This guide gives you the basic sequence so you can begin calmly, even if you are still learning.
       </p>
+      <a class="primary-button" href="/#try">Try a decade</a>
+      <img src="/assets/astra/rosary.webp" alt="A rosary by the sea" width="1600" height="900">
     </header>
 
+    <div class="reading-layout"><nav class="contents" aria-label="On this page"><p class="eyebrow">On this page</p>
+<a href="#the-rosary-at-a-glance">The Rosary at a glance</a>
+<a href="#step-by-step-sequence">Step-by-step sequence</a>
+<a href="#the-mysteries-of-the-rosary">The mysteries of the Rosary</a>
+<a href="#which-mysteries-are-prayed-on-each-day">Which mysteries are prayed on each day?</a>
+<a href="#tips-for-beginners">Tips for beginners</a>
+<a href="#using-beadlight-as-a-guide">Using Beadlight as a guide</a></nav>
     <article class="article-content">
-      <h2>The Rosary at a glance</h2>
+      <h2 id="the-rosary-at-a-glance">The Rosary at a glance</h2>
       <p>
         A full Rosary is prayed in five decades. Each decade includes one mystery, one Our Father, ten Hail Marys and one Glory Be. You begin with the opening prayers, move through the five decades, and finish with the closing prayers.
       </p>
@@ -77,7 +58,7 @@
         </p>
       </div>
 
-      <h2>Step-by-step sequence</h2>
+      <h2 id="step-by-step-sequence">Step-by-step sequence</h2>
       <ol>
         <li>Make the Sign of the Cross.</li>
         <li>Pray the Apostles' Creed.</li>
@@ -91,7 +72,7 @@
         <li>Finish with the Hail Holy Queen and the closing prayer.</li>
       </ol>
 
-      <h2>The mysteries of the Rosary</h2>
+      <h2 id="the-mysteries-of-the-rosary">The mysteries of the Rosary</h2>
       <p>
         Each decade is connected to a mystery from the life of Jesus and Mary. The four mystery sets are:
       </p>
@@ -102,12 +83,12 @@
         <li>Glorious Mysteries: the Resurrection, Ascension, Descent of the Holy Spirit, Assumption and Coronation of Mary.</li>
       </ul>
 
-      <h2>Which mysteries are prayed on each day?</h2>
+      <h2 id="which-mysteries-are-prayed-on-each-day">Which mysteries are prayed on each day?</h2>
       <p>
         A common weekly pattern is Joyful on Monday and Saturday, Sorrowful on Tuesday and Friday, Glorious on Wednesday and Sunday, and Luminous on Thursday.
       </p>
 
-      <h2>Tips for beginners</h2>
+      <h2 id="tips-for-beginners">Tips for beginners</h2>
       <ul>
         <li>Start slowly. It is better to pray attentively than to rush.</li>
         <li>Use the beads or on-screen progress to keep your place.</li>
@@ -116,7 +97,7 @@
         <li>Pray one decade if a full Rosary feels too much at first.</li>
       </ul>
 
-      <h2>Using Beadlight as a guide</h2>
+      <h2 id="using-beadlight-as-a-guide">Using Beadlight as a guide</h2>
       <p>
         Beadlight keeps the Rosary sequence in order, shows the current prayer, and helps you move bead by bead. Guided Audio is available as an optional upgrade for spoken prayer guidance and hands-free progression.
       </p>
@@ -125,38 +106,9 @@
         <a class="primary-button" href="../download/" data-analytics-event="download_click">Download Beadlight free</a>
       </p>
     </article>
-  </main>
-
-  <div class="dailyshipped-badge">
-    <a href="https://dailyshipped.com/startup/beadlight?ref=badge"><img src="https://dailyshipped.com/badge/beadlight" alt="Featured on Daily Shipped" width="230" height="56"></a>
   </div>
-
-  <footer class="site-footer marketing-footer">
-    <div class="footer-brand">
-      <a class="brand" href="../" aria-label="Beadlight home">
-        <img src="../assets/beadlight-icon-v14-192.png" alt="" width="44" height="44">
-        <span><strong>Beadlight</strong></span>
-      </a>
-      <p>Beadlight handles the sequence, so you can focus on the prayer.</p>
-    </div>
-
-    <nav aria-label="Footer navigation">
-      <a href="../#features">Features</a>
-      <a href="../#pricing">Pricing</a>
-      <a href="../#story">Our Story</a>
-      <a href="../support/" data-analytics-event="support_navigation">Support</a>
-      <a href="../roadmap/" data-analytics-event="roadmap_navigation">Roadmap</a>
-      <a href="../blog/">Blog</a>
-      <a href="../privacy/">Privacy</a>
-      <a href="../how-to-pray-the-rosary/" aria-current="page">How to Pray the Rosary</a>
-      <a href="../download/" data-analytics-event="download_click">Download the app</a>
-    </nav>
-
-    <p class="copyright">&copy; 2026 Beadlight. Beadlight is operated by Sam Warburton, trading as Mercian Digital.</p>
-  </footer>
-
-  <a class="mobile-download-bar" href="../download/" data-analytics-event="download_click">Download Beadlight free</a>
-
+  </main>
+  {% include footer.html %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -174,6 +126,5 @@
     "mainEntityOfPage": "https://beadlight.app/how-to-pray-the-rosary/"
   }
   </script>
-  <script src="../site.js" defer></script>
 </body>
 </html>

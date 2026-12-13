@@ -1,0 +1,79 @@
+body:has(dialog[open]) { overflow:hidden }
+dialog { padding:0; border:0; background:var(--paper); color:var(--navy); border-radius:28px; box-shadow:0 25px 90px #00102052; overscroll-behavior:contain }
+dialog::backdrop { background:#061527a8; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px) }
+#zoom { width:min(88vw,40dvh,460px); max-height:96dvh; border-radius:min(12vw,5.1dvh); overflow:hidden; background:#101317; position:fixed }
+#zoom img { width:100%; max-height:96dvh; object-fit:contain }
+.close-shot { position:absolute; top:7%; right:4%; width:40px; height:40px; background:#122236ee; color:white; font-size:1.5rem; border-radius:50%; line-height:1 }
+#session { width:min(95vw,436px); max-width:100vw; height:min(92dvh,860px); max-height:100dvh; --stage-start:#fff8f1; --stage-end:#e7baae; --card:#fff9ecdb; --soft:#ffffff86; --accent:#9d562e; --selected:#efce9d; --app-ink:#27221e; background:linear-gradient(155deg,var(--stage-start),var(--stage-end)); color:var(--app-ink); transition:background .3s; font-family:-apple-system,BlinkMacSystemFont,"DM Sans",sans-serif }
+[data-mode=dark] #session { --stage-start:#271f1d; --stage-end:#181b21; --card:#33302df2; --soft:#ffffff14; --accent:#ffcf89; --selected:#6e4e2e; --app-ink:#fff5e6 }
+.session-layout { height:100%; min-height:496px; display:grid; grid-template-rows:auto minmax(100px,1fr) auto auto; padding:17px 17px 22px; gap:10px }
+.session-header,.prayer-header,.guided-strip,.guided-options,.step-controls,#options header,.hands { display:flex; align-items:center; gap:7px }
+.session-header>div,.prayer-header>div { flex:1; min-width:0 }
+.session-header strong { font:600 1.7rem/1 var(--serif); letter-spacing:-.04em; display:block }
+.session-header span { display:block; font-size:.78rem; margin-top:4px; opacity:.78 }
+#session button { border-radius:60px; min-height:44px; font-weight:600 }
+#session button:not(.guided-options,#beadfield) { background:var(--soft); border:1px solid #fff5 }
+.session-header button,#read-mode,.listen { display:grid; place-items:center; width:42px; flex-shrink:0 }
+#session svg { width:21px; height:21px }
+#session #beadfield { width:100%; height:100%; border-radius:8px; touch-action:none; user-select:none; -webkit-user-select:none; position:relative; cursor:grab }
+#beadfield:active { cursor:grabbing }
+#beadfield canvas { position:absolute; inset:0; width:100%; height:100% }
+#session-help { text-align:center; font-size:.9rem; line-height:1.3; margin:0 0 4px }
+.prayer-sheet { background:var(--card); border-radius:20px; border:1px solid #e6b06550; padding:16px; display:flex; flex-direction:column; gap:12px; max-height:min(54dvh,432px); min-height:242px; box-shadow:0 6px 24px #57210b0a }
+.prayer-sheet.compact { min-height:0 }
+.prayer-set { font-size:.78rem; text-transform:uppercase; letter-spacing:.055em; font-weight:600; color:var(--accent) }
+.prayer-sheet h3 { font-weight:600; margin-top:.16em; letter-spacing:-.03em; font-size:1.58rem; color:inherit }
+#read-mode[aria-pressed=true] .slash { display:none }
+#words { flex:1 1 auto; font:400 1.21rem/1.37 var(--serif); overflow-y:auto; scrollbar-width:thin; white-space:pre-line; padding:0 4px 0 1px; overscroll-behavior:contain }
+.guided-strip { background:var(--soft); border-radius:13px; padding:5px 10px 5px 5px; gap:10px; flex-shrink:0 }
+.guided-options { text-align:left; justify-content:space-between; flex:1; line-height:1.27 }
+.guided-options small { display:block; font-size:.83rem; font-weight:400 }
+.listen .play-icon { width:100%; height:100%; border:none; color:var(--accent) }
+.listen.playing .play-icon::before { clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%); margin:0 }
+.listen .play-icon::before { width:14px; height:16px }
+.step-controls { flex-shrink:0; font-size:.96rem }
+.step-controls button { display:flex; align-items:center; gap:8px; justify-content:center }
+.previous { width:18% }
+#session .next { width:45%; background:var(--selected) }
+.next svg { transform:rotate(180deg); order:-1 }
+#step-label { margin:auto; font-size:.85rem; white-space:nowrap; font-variant-numeric:tabular-nums }
+.audio-error:empty { display:none }
+.audio-error { font-size:.88rem }
+.finished { min-height:100%; padding:36px 24px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:.9rem }
+.finished h3 { color:inherit; font-size:2.3rem }
+.finished p { margin-bottom:1.1rem }
+.finished button,.finished a { width:min(100%,16rem) }
+#options { width:min(91vw,390px); padding:20px; max-height:90dvh }
+#options::backdrop { backdrop-filter:none; background:#09101e65 }
+#options header { justify-content:space-between; margin-bottom:16px }
+#options h3 { font:600 1.14rem/1.2 var(--sans); letter-spacing:-.025em }
+#options h4 { margin:1.1em 0 .5em; font-size:1rem }
+#options p { font-size:.94rem; color:var(--text) }
+#options button { min-height:44px; font-size:1rem }
+#options .voice button { flex:1; min-width:0 }
+#done-options { color:var(--ochre); font-weight:600; padding-inline:5px }
+.hands { justify-content:space-between; font-size:1rem; font-weight:600; margin:1.2rem 0 .25rem; min-height:44px }
+.hands input { width:23px; height:23px; accent-color:#4a755a }
+.choices { display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:16px }
+.choices button { display:grid; place-items:center; text-align:center; padding:14px 6px; background:var(--sand); border-radius:13px; gap:8px; font-weight:600 }
+.choices button[aria-pressed=true] { box-shadow:inset 0 0 0 2px var(--gold) }
+.choices small { color:var(--text); display:block; font-size:.86rem; font-weight:400; line-height:1.3 }
+.choice-beads { display:flex; gap:2px; align-items:center; height:24px }
+.choice-beads i { display:block; border-radius:50%; width:16px; height:16px; background:radial-gradient(circle at 30% 25%,white -10%,var(--bright) 25%,var(--deep) 93%); box-shadow:inset -1px -1px 2px #53250733,0 2px 3px #4825031a }
+.choice-beads i:nth-child(3) { width:21px; height:21px }
+@media(max-width:520px) {
+  #session { border-radius:0; width:100vw; height:100dvh }
+  .session-layout { padding:max(14px,env(safe-area-inset-top)) 14px max(18px,env(safe-area-inset-bottom)) }
+}
+@media(max-height:700px),(max-width:365px) {
+  .session-layout { gap:6px; padding:10px }
+  .session-header { gap:3px }
+  .session-header strong { font-size:1.35rem }
+  .session-header button { width:39px }
+  .prayer-sheet { padding:12px; gap:7px; max-height:56dvh }
+  #words { font-size:1.1rem; line-height:1.28 }
+  .prayer-sheet h3 { font-size:1.34rem }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; animation:none!important }
+}
