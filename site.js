@@ -1,9 +1,5 @@
 (function () {
-  const root = document.documentElement.dataset.siteRoot || ".";
   const isSpanish = document.documentElement.lang === "es";
-  const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let revealObserver = null;
-
   function ready(callback) {
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", callback);
@@ -149,9 +145,10 @@
 
     if (!header || !toggle || !nav) return;
 
+    header.classList.add("has-menu");
     function setOpen(isOpen) {
       header.classList.toggle("is-menu-open", isOpen);
-      document.body.classList.toggle("is-menu-open", isOpen);
+      if (isOpen) nav.querySelector("a").focus();
       toggle.setAttribute("aria-expanded", String(isOpen));
     }
 
@@ -164,43 +161,20 @@
     });
 
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape" && header.classList.contains("is-menu-open")) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    header.addEventListener("focusout", event => {
+      if (event.relatedTarget && !header.contains(event.relatedTarget)) setOpen(false);
     });
 
     document.addEventListener("click", (event) => {
       if (!header.classList.contains("is-menu-open")) return;
       if (header.contains(event.target)) return;
       setOpen(false);
-    });
-  }
-
-  function initDailyMystery() {
-    const targets = document.querySelectorAll("[data-daily-mystery]");
-    if (!targets.length) return;
-
-    const mysteriesByDay = isSpanish
-      ? [
-        "Misterios Gloriosos",
-        "Misterios Gozosos",
-        "Misterios Dolorosos",
-        "Misterios Gloriosos",
-        "Misterios Luminosos",
-        "Misterios Dolorosos",
-        "Misterios Gozosos"
-      ]
-      : [
-        "Glorious Mysteries",
-        "Joyful Mysteries",
-        "Sorrowful Mysteries",
-        "Glorious Mysteries",
-        "Luminous Mysteries",
-        "Sorrowful Mysteries",
-        "Joyful Mysteries"
-      ];
-
-    const mystery = mysteriesByDay[new Date().getDay()];
-    targets.forEach((target) => {
-      target.textContent = mystery;
     });
   }
 
@@ -217,212 +191,30 @@
     });
   }
 
-  function initScrollAnimations() {
-    if (motionQuery.matches) return;
-
-    const selectors = [
-      ".trust-strip",
-      ".problem-section .section-heading",
-      ".problem-copy > *",
-      ".feature-story",
-      ".steps-path",
-      ".steps-path li",
-      ".guided-grid > *",
-      ".founder-section > *",
-      ".pricing-card",
-      ".faq-list details",
-      ".roadmap-home > *",
-      ".roadmap-preview-card",
-      ".final-cta > *",
-      ".support-hero > *",
-      ".support-form-card",
-      ".support-info-card",
-      ".roadmap-hero > *",
-      ".roadmap-filter-panel",
-      ".roadmap-summary-card",
-      ".roadmap-status-group",
-      ".roadmap-feedback-card",
-      ".article-hero > *",
-      ".article-content > *",
-      ".legal-content > *"
-    ];
-
-    const elements = uniqueElements(selectors.flatMap((selector) => Array.from(document.querySelectorAll(selector))));
-    if (!elements.length) return;
-
-    if ("IntersectionObserver" in window) {
-      revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("is-visible");
-          revealObserver.unobserve(entry.target);
-        });
-      }, {
-        rootMargin: "0px 0px -12% 0px",
-        threshold: 0.12
+  function initJournal() {
+    const search = document.querySelector("#journal-search");
+    if (!search) return;
+    const posts = Array.from(document.querySelectorAll(".blog-post-card"));
+    const count = document.querySelector("#journal-count");
+    search.parentElement.hidden = false;
+    search.addEventListener("input", () => {
+      const q = search.value.trim().toLowerCase();
+      let matches = 0;
+      posts.forEach(post => {
+        post.hidden = !(post.textContent + " " + post.dataset.topics).toLowerCase().includes(q);
+        if (!post.hidden) matches++;
       });
-    }
-
-    prepareRevealItems(elements);
-    document.body.classList.add("is-reveal-ready");
-  }
-
-  function prepareRevealItems(elements) {
-    if (motionQuery.matches) return;
-
-    uniqueElements(Array.from(elements)).forEach((element, index) => {
-      if (element.classList.contains("reveal-item")) return;
-
-      element.classList.add("reveal-item");
-      element.style.setProperty("--reveal-delay", `${Math.min((index % 5) * 70, 280)}ms`);
-
-      if (revealObserver) {
-        revealObserver.observe(element);
-        return;
-      }
-
-      element.classList.add("is-visible");
+      count.textContent = !q ? "" : matches ? matches + (matches === 1 ? " result" : " results") : "No matches. Try a different word.";
     });
-  }
-
-  function uniqueElements(elements) {
-    return Array.from(new Set(elements)).filter((element) => element instanceof HTMLElement);
-  }
-
-  function initButtonMotion() {
-    if (motionQuery.matches) return;
-
-    document.addEventListener("pointerdown", (event) => {
-      const target = event.target.closest(".primary-button, .secondary-button, .nav-pill, .mobile-download-bar, .menu-toggle");
-      if (!target) return;
-
-      const rect = target.getBoundingClientRect();
-      const ripple = document.createElement("span");
-      ripple.className = "button-ripple";
-      ripple.style.setProperty("--ripple-x", `${event.clientX - rect.left}px`);
-      ripple.style.setProperty("--ripple-y", `${event.clientY - rect.top}px`);
-      target.append(ripple);
-
-      window.setTimeout(() => {
-        ripple.remove();
-      }, 720);
-    });
-  }
-
-  async function initRoadmapPreview() {
-    const mount = document.getElementById("homepageRoadmapPreview");
-    if (!mount) return;
-
-    try {
-      const items = await loadRoadmapItems();
-      renderRoadmapPreview(mount, items);
-    } catch (error) {
-      mount.innerHTML = `<div class="empty-state">${isSpanish ? "La vista previa de la hoja de ruta no está disponible temporalmente." : "Roadmap preview is temporarily unavailable."}</div>`;
-    }
-  }
-
-  async function loadRoadmapItems() {
-    const config = window.BEADLIGHT_SUPABASE || {};
-
-    if (config.url && config.anonKey && !config.url.includes("PASTE_YOUR")) {
-      const endpoint = `${config.url.replace(/\/$/, "")}/rest/v1/roadmap_items?is_public=eq.true&select=id,title,summary,status,tag,priority,created_at&order=created_at.desc`;
-      const response = await fetch(endpoint, {
-        headers: {
-          apikey: config.anonKey,
-          Authorization: `Bearer ${config.anonKey}`
-        }
-      });
-
-      if (response.ok) {
-        return normalizeRoadmapItems(await response.json());
-      }
-    }
-
-    const fallback = await fetch(`${root}/data/roadmap.json`, { cache: "no-store" });
-    if (!fallback.ok) throw new Error("Static roadmap file was not found.");
-
-    const payload = await fallback.json();
-    return normalizeRoadmapItems(payload.items || []);
-  }
-
-  function normalizeRoadmapItems(items) {
-    const aliases = {
-      "wont-do": "not-planned"
-    };
-
-    return items.map((item) => ({
-      ...item,
-      status: aliases[item.status] || item.status || "under-consideration"
-    }));
-  }
-
-  function renderRoadmapPreview(mount, items) {
-    const statusOrder = {
-      "in-progress": 1,
-      planned: 2,
-      "under-consideration": 3,
-      released: 4,
-      "not-planned": 5
-    };
-
-    const selected = [...items]
-      .filter((item) => item.status !== "not-planned")
-      .sort((a, b) => (statusOrder[a.status] || 99) - (statusOrder[b.status] || 99))
-      .slice(0, 3);
-
-    if (!selected.length) {
-      mount.innerHTML = `<div class="empty-state">${isSpanish ? "Todavía no hay elementos públicos de la hoja de ruta disponibles." : "No public roadmap items are available yet."}</div>`;
-      return;
-    }
-
-    mount.innerHTML = selected.map((item) => `
-      <article class="roadmap-preview-card">
-        <span>${escapeHtml(statusLabel(item.status))}</span>
-        <h3>${escapeHtml(item.title || (isSpanish ? "Elemento de la hoja de ruta" : "Roadmap item"))}</h3>
-        <p>${escapeHtml(item.summary || "")}</p>
-      </article>
-    `).join("");
-
-    prepareRevealItems(mount.querySelectorAll(".roadmap-preview-card"));
-  }
-
-  function statusLabel(value) {
-    const labels = isSpanish
-      ? {
-        "in-progress": "En progreso",
-        planned: "Planificado",
-        "under-consideration": "En consideración",
-        released: "Publicado",
-        "not-planned": "No planificado"
-      }
-      : {
-        "in-progress": "In progress",
-        planned: "Planned",
-        "under-consideration": "Under consideration",
-        released: "Released",
-        "not-planned": "Not planned"
-      };
-
-    return labels[value] || value || (isSpanish ? "Hoja de ruta" : "Roadmap");
-  }
-
-  function escapeHtml(value) {
-    return String(value).replace(/[&<>'"]/g, (char) => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      "'": "&#39;",
-      '"': "&quot;"
-    }[char]));
   }
 
   ready(() => {
+    initJournal();
+    document.querySelectorAll(".main-nav a").forEach(link => {
+      if (!link.hash && link.pathname === location.pathname) link.setAttribute("aria-current", "page");
+    });
     initAnalyticsDelegation();
     initMenu();
-    initDailyMystery();
     initFaqTracking();
-    initScrollAnimations();
-    initButtonMotion();
-    initRoadmapPreview();
   });
 }());

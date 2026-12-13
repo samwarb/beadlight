@@ -1,3 +1,7 @@
+---
+layout: null
+lang: en
+---
 <!doctype html>
 <html lang="en" data-site-root="..">
 <head>
@@ -17,54 +21,22 @@
   <meta name="twitter:title" content="Beadlight Roadmap">
   <meta name="twitter:description" content="Follow planned improvements for Beadlight.">
   <meta name="twitter:image" content="https://beadlight.app/assets/app-preview.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../marketing.css">
+  {% include type.html %}
   <link rel="icon" href="../assets/beadlight-icon-v14-192.png">
   <link rel="apple-touch-icon" href="../assets/beadlight-icon-v14-192.png">
   <link rel="manifest" href="../site.webmanifest">
 </head>
 
 <body class="marketing-page roadmap-public-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header marketing-header" data-site-header>
-    <a class="brand" href="../" aria-label="Beadlight home">
-      <img src="../assets/beadlight-icon-v14-192.png" alt="" width="50" height="50">
-      <span>
-        <strong>Beadlight</strong>
-        <small>Rosary prayer companion</small>
-      </span>
-    </a>
-
-    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-      <a href="../#features">Features</a>
-      <a href="../#guided-audio">Guided Audio</a>
-      <a href="../#pricing">Pricing</a>
-      <a href="../#story">Our Story</a>
-      <a href="../support/" data-analytics-event="support_navigation">Support</a>
-      <a href="../blog/">Blog</a>
-    </nav>
-
-    <div class="header-actions">
-      <a class="nav-pill" href="../download/" data-analytics-event="download_click">Download free</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-menu-toggle>
-        <span>Menu</span>
-      </button>
-    </div>
-  </header>
-
+  {% include header.html %}
   <main class="section-shell roadmap-page" id="main">
     <section class="roadmap-hero">
       <p class="eyebrow">Product roadmap</p>
 
-      <h1>What’s coming next for Beadlight</h1>
+      <h1>What’s next for Beadlight?</h1>
 
       <p class="lead">
-        A transparent look at the features, fixes, and improvements being considered,
-        planned, worked on, released, or not currently planned.
+        Browse ideas, follow work in progress and see what’s already in the app.
       </p>
 
       <div class="current-sprint-card">
@@ -141,36 +113,7 @@
       <a class="primary-button" href="../support/">Send feedback</a>
     </section>
   </main>
-
-  <div class="dailyshipped-badge">
-    <a href="https://dailyshipped.com/startup/beadlight?ref=badge"><img src="https://dailyshipped.com/badge/beadlight" alt="Featured on Daily Shipped" width="230" height="56"></a>
-  </div>
-
-  <footer class="site-footer">
-    <div class="footer-brand">
-      <a class="brand" href="../" aria-label="Beadlight home">
-        <img src="../assets/beadlight-icon-v14-192.png" alt="" width="44" height="44">
-        <span><strong>Beadlight</strong></span>
-      </a>
-      <p>Beadlight handles the sequence, so you can focus on the prayer.</p>
-    </div>
-
-    <nav aria-label="Footer navigation">
-      <a href="../#features">Features</a>
-      <a href="../#pricing">Pricing</a>
-      <a href="../#story">Our Story</a>
-      <a href="../privacy/">Privacy</a>
-      <a href="../support/" data-analytics-event="support_navigation">Support</a>
-      <a href="../roadmap/" aria-current="page" data-analytics-event="roadmap_navigation">Roadmap</a>
-      <a href="../blog/">Blog</a>
-      <a href="../how-to-pray-the-rosary/">How to Pray the Rosary</a>
-      <a href="../download/" data-analytics-event="download_click">Download the app</a>
-    </nav>
-
-    <p class="copyright">&copy; 2026 Beadlight. Beadlight is operated by Sam Warburton, trading as Mercian Digital.</p>
-  </footer>
-
-  <a class="mobile-download-bar" href="../download/" data-analytics-event="download_click">Download Beadlight free</a>
+  {% include footer.html %}
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="../supabase-config.js"></script>

@@ -5,9 +5,12 @@
   var title = document.getElementById("downloadTitle");
   var message = document.getElementById("downloadMessage");
   var note = document.getElementById("loadingNote");
-  if (!card || !title || !message || !note) return;
+  // On the homepage, prepare the direct store badges with the same attribution,
+  // but never redirect anyone automatically.
+  var badgesOnly = !card && document.querySelector(".badges");
+  if (!badgesOnly && (!card || !title || !message || !note)) return;
 
-  var offerCode = (card.getAttribute("data-offer-code") || "").trim();
+  var offerCode = (card && card.getAttribute("data-offer-code") || "").trim();
   var landingPage = window.location.pathname || "/download/";
   var appleStore = offerCode === "ROSARY90"
     ? "https://apps.apple.com/redeem?ctx=offercodes&id=6773049841&code=ROSARY90"
@@ -18,7 +21,7 @@
   var isIOS = /iPad|iPhone|iPod/.test(userAgent)
     || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var isSpanish = /^es(?:-|$)/i.test(document.documentElement.lang || "");
-  var isCampaignLanding = card.hasAttribute("data-campaign-landing");
+  var isCampaignLanding = card && card.hasAttribute("data-campaign-landing");
   var context = window.beadlightCampaignContext || {};
 
   function bounded(value) {
@@ -70,6 +73,8 @@
     });
   });
 
+  if (badgesOnly) return;
+
   function eventProperties(destination, handoffType) {
     return {
       store_destination: destination,
@@ -80,6 +85,7 @@
   }
 
   function trackStoreLink(destination, link, event) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     var shouldWaitForAnalytics = window.beadlightAnalyticsAllowed !== false;
     var didNavigate = false;
     var fallbackTimer = null;

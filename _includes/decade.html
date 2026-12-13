@@ -1,0 +1,35 @@
+<div class="device" role="group" aria-label="{{ t.preview }}">
+  <div class="rim">
+    <div class="screen">
+      <div class="status" aria-hidden="true">
+        9:41
+        <svg width="50" height="11" viewBox="0 0 50 11" fill="currentColor">
+          <path d="M0 10V7h2v3zm4 0V5h2v5zm4 0V3h2v7zm4 0V1h2v9z"/>
+          <path d="M17 4a10 10 0 0 1 14 0m-12 2a7 7 0 0 1 10 0m-8 2a4 4 0 0 1 6 0" stroke="currentColor" stroke-width="1.6" fill="none"/>
+          <circle cx="24" cy="9.3" r="1"/><rect x="34" y="2.1" rx="2" width="13" height="7" stroke="currentColor" fill="none"/>
+          <rect x="35.3" y="3.3" width="10.5" height="4.5" rx=".8"/><path d="M49 4v3h1V4Z"/>
+        </svg>
+      </div>
+      <div class="screen-head">Beadlight</div>
+      <div class="phone-start">
+        <img class="beads" src="/assets/rosary.svg" alt="" width="230" height="300">
+        <p class="phone-label">{{ t.today }}</p>
+        <strong class="phone-mystery">{{ t.mysteries }}</strong>
+        <a href="/how-to-pray-the-rosary/" class="begin">{{ t.try }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="practice" hidden>
+        <button type="button" class="exit-prayer" aria-label="{{ t.exit }}">×</button>
+        <p class="intent"></p>
+        <div class="decade-beads" aria-hidden="true"></div>
+        <div class="prayer" aria-live="polite" aria-atomic="true" tabindex="0">
+          <strong></strong>
+          <p></p>
+        </div>
+        <div class="step-controls">
+          <button class="back" type="button" aria-label="{{ t.back }}">←</button>
+          <button type="button" class="advance">{{ t.next }}</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

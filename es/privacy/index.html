@@ -1,3 +1,7 @@
+---
+layout: null
+lang: es
+---
 <!doctype html>
 <html lang="es" data-site-root="../.." data-privacy-path="./">
 <head>
@@ -17,45 +21,14 @@
   <meta name="twitter:title" content="Política de Privacidad de Beadlight">
   <meta name="twitter:description" content="Cómo Beadlight gestiona las cuentas, las intenciones de oración privadas, las devociones, la actividad de oración, las compras y la información de soporte.">
   <meta name="twitter:image" content="https://beadlight.app/assets/app-preview.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
-  <link rel="stylesheet" href="../../marketing.css">
+  {% include type.html %}
   <link rel="icon" href="../../assets/beadlight-icon-v14-192.png">
   <link rel="apple-touch-icon" href="../../assets/beadlight-icon-v14-192.png">
   <link rel="manifest" href="../../site.webmanifest">
 </head>
 
 <body class="marketing-page legal-page">
-  <a class="skip-link" href="#main">Ir al contenido</a>
-
-  <header class="site-header marketing-header" data-site-header>
-    <a class="brand" href="../../" aria-label="Inicio de Beadlight">
-      <img src="../../assets/beadlight-icon-v14-192.png" alt="" width="50" height="50">
-      <span>
-        <strong>Beadlight</strong>
-        <small>Compañero de oración del Rosario</small>
-      </span>
-    </a>
-
-    <nav class="site-nav" id="siteNav" aria-label="Navegación principal">
-      <a href="../../#features">Funciones</a>
-      <a href="../../#guided-audio">Audio guiado</a>
-      <a href="../../#pricing">Precios</a>
-      <a href="../../#story">Nuestra historia</a>
-      <a href="../../support/" data-analytics-event="support_navigation">Soporte</a>
-      <a href="../../blog/">Blog</a>
-    </nav>
-
-    <div class="header-actions">
-      <a class="nav-pill" href="../../download/" data-analytics-event="download_click">Descarga gratis</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-menu-toggle>
-        <span>Menú</span>
-      </button>
-    </div>
-  </header>
-
+  {% include header.html %}
   <main class="section-shell" id="main">
     <section class="roadmap-hero">
       <p class="eyebrow">Beadlight</p>
@@ -64,6 +37,22 @@
     </section>
 
     <section class="admin-panel legal-content">
+      <details class="contents"><summary>En esta página</summary>
+        <ul>
+          <li><a href="#privacidad-de-un-vistazo">Privacidad de un vistazo</a></li>
+          <li><a href="#informacion-que-gestionamos">Información que gestionamos</a></li>
+          <li><a href="#como-utilizamos-la-informacion">Cómo utilizamos la información</a></li>
+          <li><a href="#bases-legales">Bases legales</a></li>
+          <li><a href="#comparticion-y-proveedores-de-servicios">Compartición y proveedores de servicios</a></li>
+          <li><a href="#conservacion-y-eliminacion">Conservación y eliminación</a></li>
+          <li><a href="#eliminacion-de-la-cuenta">Eliminación de la cuenta</a></li>
+          <li><a href="#tus-opciones-y-derechos">Tus opciones y derechos</a></li>
+          <li><a href="#privacidad-de-los-menores">Privacidad de los menores</a></li>
+          <li><a href="#seguridad-y-tratamiento-internacional">Seguridad y tratamiento internacional</a></li>
+          <li><a href="#cambios-en-esta-politica">Cambios en esta política</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </details>
       <p>
         Esta Política de Privacidad explica cómo Beadlight gestiona la información cuando utilizas la
         aplicación Beadlight para iOS o Android, el sitio web de Beadlight o los servicios de soporte
@@ -77,7 +66,7 @@
         o a través de la <a href="../support/">página de soporte de Beadlight</a>.
       </p>
 
-      <h2>Privacidad de un vistazo</h2>
+      <h2 id="privacidad-de-un-vistazo">Privacidad de un vistazo</h2>
 
       <ul>
         <li>Puedes utilizar Beadlight sin crear una cuenta.</li>
@@ -88,7 +77,7 @@
         <li>Beadlight no vende información personal ni utiliza información para el seguimiento de publicidad entre aplicaciones.</li>
       </ul>
 
-      <h2>Información que gestionamos</h2>
+      <h2 id="informacion-que-gestionamos">Información que gestionamos</h2>
 
       <h3>Información de la cuenta y autenticación</h3>
 
@@ -346,7 +335,7 @@
         tu elección mediante el control «Configuración de privacidad».
       </p>
 
-      <h2>Cómo utilizamos la información</h2>
+      <h2 id="como-utilizamos-la-informacion">Cómo utilizamos la información</h2>
 
       <ul>
         <li>para proporcionar las funciones de Rosario, devociones, intenciones, audio, recordatorios y accesibilidad que solicites;</li>
@@ -362,7 +351,7 @@
         <li>para cumplir obligaciones legales y hacer valer nuestros derechos.</li>
       </ul>
 
-      <h2>Bases legales</h2>
+      <h2 id="bases-legales">Bases legales</h2>
 
       <p>
         Cuando se aplica la legislación británica o europea de protección de datos, procesamos la
@@ -375,7 +364,7 @@
         procesamos información cuando es necesario para cumplir obligaciones legales.
       </p>
 
-      <h2>Compartición y proveedores de servicios</h2>
+      <h2 id="comparticion-y-proveedores-de-servicios">Compartición y proveedores de servicios</h2>
 
       <p>
         Beadlight no vende información personal. Compartimos información únicamente cuando es
@@ -399,7 +388,7 @@
         usuarios o el servicio, o para investigar fraudes, abusos o incidentes de seguridad.
       </p>
 
-      <h2>Conservación y eliminación</h2>
+      <h2 id="conservacion-y-eliminacion">Conservación y eliminación</h2>
 
       <p>
         La información de la cuenta, las intenciones sincronizadas, las devociones guardadas y los
@@ -428,7 +417,7 @@
         contabilidad, los impuestos, la prevención del fraude y fines legales.
       </p>
 
-      <h2>Eliminación de la cuenta</h2>
+      <h2 id="eliminacion-de-la-cuenta">Eliminación de la cuenta</h2>
 
       <p>
         Puedes eliminar tu cuenta de Beadlight desde la aplicación, en Ajustes, Cuenta y Premium,
@@ -452,7 +441,7 @@
         <a href="mailto:support@merciandigital.co.uk">support@merciandigital.co.uk</a>.
       </p>
 
-      <h2>Tus opciones y derechos</h2>
+      <h2 id="tus-opciones-y-derechos">Tus opciones y derechos</h2>
 
       <p>
         Puedes utilizar la aplicación principal sin una cuenta, decidir si introduces una intención o
@@ -475,7 +464,7 @@
         podamos recuperarlos o eliminarlos de forma individual.
       </p>
 
-      <h2>Privacidad de los menores</h2>
+      <h2 id="privacidad-de-los-menores">Privacidad de los menores</h2>
 
       <p>
         Beadlight no está dirigido a menores de 13 años y no recopilamos deliberadamente información
@@ -483,7 +472,7 @@
         contacta con nosotros y la revisaremos y eliminaremos cuando corresponda.
       </p>
 
-      <h2>Seguridad y tratamiento internacional</h2>
+      <h2 id="seguridad-y-tratamiento-internacional">Seguridad y tratamiento internacional</h2>
 
       <p>
         Utilizamos salvaguardas técnicas y organizativas razonables, incluidas conexiones de red
@@ -497,7 +486,7 @@
         internacionales.
       </p>
 
-      <h2>Cambios en esta política</h2>
+      <h2 id="cambios-en-esta-politica">Cambios en esta política</h2>
 
       <p>
         Podemos actualizar esta Política de Privacidad cuando cambie Beadlight o cambien los requisitos
@@ -506,7 +495,7 @@
         apropiado.
       </p>
 
-      <h2>Contacto</h2>
+      <h2 id="contacto">Contacto</h2>
 
       <p>
         Sam Warburton, que trabaja con el nombre comercial Mercian Digital<br>
@@ -515,36 +504,8 @@
       </p>
     </section>
   </main>
+  {% include footer.html %}
 
-  <div class="dailyshipped-badge">
-    <a href="https://dailyshipped.com/startup/beadlight?ref=badge"><img src="https://dailyshipped.com/badge/beadlight" alt="Featured on Daily Shipped" width="230" height="56"></a>
-  </div>
-
-  <footer class="site-footer">
-    <div class="footer-brand">
-      <a class="brand" href="../../" aria-label="Inicio de Beadlight">
-        <img src="../../assets/beadlight-icon-v14-192.png" alt="" width="44" height="44">
-        <span><strong>Beadlight</strong></span>
-      </a>
-      <p>Beadlight se ocupa de la secuencia para que puedas concentrarte en la oración.</p>
-    </div>
-
-    <nav aria-label="Navegación del pie de página">
-      <a href="../../#features">Funciones</a>
-      <a href="../../#pricing">Precios</a>
-      <a href="../../#story">Nuestra historia</a>
-      <a href="./" aria-current="page">Privacidad</a>
-      <a href="../support/" data-analytics-event="support_navigation">Soporte</a>
-      <a href="../../roadmap/" data-analytics-event="roadmap_navigation">Hoja de ruta</a>
-      <a href="../../blog/">Blog</a>
-      <a href="../../how-to-pray-the-rosary/">Cómo rezar el Rosario</a>
-      <a href="../download/" data-analytics-event="download_click">Descarga la aplicación</a>
-    </nav>
-
-    <p class="copyright">&copy; 2026 Beadlight. Beadlight está operado por Sam Warburton, que trabaja con el nombre comercial Mercian Digital.</p>
-  </footer>
-
-  <a class="mobile-download-bar" href="../download/" data-analytics-event="download_click">Descarga Beadlight gratis</a>
   <script src="../../site.js" defer></script>
 </body>
 </html>

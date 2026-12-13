@@ -1,3 +1,7 @@
+---
+layout: null
+lang: es
+---
 <!doctype html>
 <html lang="es" data-site-root="../.." data-privacy-path="../privacy/">
 <head>
@@ -17,45 +21,14 @@
   <meta name="twitter:title" content="Soporte de Beadlight">
   <meta name="twitter:description" content="Contacta con el soporte de Beadlight, informa de un error o sugiere una mejora.">
   <meta name="twitter:image" content="https://beadlight.app/assets/app-preview.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
-  <link rel="stylesheet" href="../../marketing.css">
+  {% include type.html %}
   <link rel="icon" href="../../assets/beadlight-icon-v14-192.png">
   <link rel="apple-touch-icon" href="../../assets/beadlight-icon-v14-192.png">
   <link rel="manifest" href="../../site.webmanifest">
 </head>
 
 <body class="marketing-page support-public-page">
-  <a class="skip-link" href="#main">Ir al contenido</a>
-
-  <header class="site-header marketing-header" data-site-header>
-    <a class="brand" href="../" aria-label="Inicio de Beadlight">
-      <img src="../../assets/beadlight-icon-v14-192.png" alt="" width="50" height="50">
-      <span>
-        <strong>Beadlight</strong>
-        <small>Compañero de oración del Rosario</small>
-      </span>
-    </a>
-
-    <nav class="site-nav" id="siteNav" aria-label="Navegación principal">
-      <a href="../#features">Funciones</a>
-      <a href="../#guided-audio">Audio guiado</a>
-      <a href="../#pricing">Precios</a>
-      <a href="../#story">Nuestra historia</a>
-      <a href="../support/" aria-current="page" data-analytics-event="support_navigation">Soporte</a>
-      <a href="../../blog/">Blog</a>
-    </nav>
-
-    <div class="header-actions">
-      <a class="nav-pill" href="../download/" data-analytics-event="download_click">Descarga gratis</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" data-menu-toggle>
-        <span>Menú</span>
-      </button>
-    </div>
-  </header>
-
+  {% include header.html %}
   <main class="support-page" id="main">
     <section class="support-hero">
       <div>
@@ -69,7 +42,7 @@
 
     <section class="support-layout">
       <div class="support-main-column">
-      <div class="support-form-card" style="margin-bottom:1.25rem">
+      <div class="support-form-card">
         <h2>Verifica tu correo electrónico</h2>
         <p>Antes de enviar una solicitud, confirma que puedes recibir mensajes en tu dirección. Esto crea un acceso gratuito de soporte y no cambia tu suscripción Premium.</p>
         <label for="verifySupportEmail">Tu correo electrónico</label>
@@ -165,38 +138,10 @@
       </aside>
     </section>
   </main>
-
-  <div class="dailyshipped-badge">
-    <a href="https://dailyshipped.com/startup/beadlight?ref=badge"><img src="https://dailyshipped.com/badge/beadlight" alt="Featured on Daily Shipped" width="230" height="56"></a>
-  </div>
-
-  <footer class="site-footer">
-    <div class="footer-brand">
-      <a class="brand" href="../" aria-label="Inicio de Beadlight">
-        <img src="../../assets/beadlight-icon-v14-192.png" alt="" width="44" height="44">
-        <span><strong>Beadlight</strong></span>
-      </a>
-      <p>Beadlight se ocupa de la secuencia para que puedas concentrarte en la oración.</p>
-    </div>
-
-    <nav aria-label="Navegación del pie de página">
-      <a href="../#features">Funciones</a>
-      <a href="../#pricing">Precios</a>
-      <a href="../#story">Nuestra historia</a>
-      <a href="../privacy/">Privacidad</a>
-      <a href="../support/" data-analytics-event="support_navigation">Soporte</a>
-      <a href="../../roadmap/">Hoja de ruta</a>
-      <a href="../../blog/">Blog</a>
-      <a href="../../how-to-pray-the-rosary/">Cómo rezar el Rosario</a>
-      <a href="../download/" data-analytics-event="download_click">Descarga la aplicación</a>
-    </nav>
-
-    <p class="copyright">&copy; 2026 Beadlight. Beadlight está operada por Sam Warburton, que trabaja con el nombre comercial Mercian Digital.</p>
-  </footer>
+  {% include footer.html %}
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="../../supabase-config.js"></script>
-  <a class="mobile-download-bar" href="../download/" data-analytics-event="download_click">Descarga Beadlight gratis</a>
 
   <script>
     const SUPPORT_FUNCTION_URL = "https://ibfdpdjknxcbvuqmvimz.supabase.co/functions/v1/dynamic-endpoint";

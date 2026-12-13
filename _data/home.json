@@ -1,0 +1,78 @@
+{
+  "en": {
+    "kicker": "A Catholic Rosary app",
+    "line1": "Pray the Rosary,",
+    "line2": "bead by bead.",
+    "lead": "Beadlight shows you each prayer and keeps your place. Pray at your own pace or follow along with guided audio.",
+    "apple": "Download on the", "google": "GET IT ON",
+    "preview": "Interactive Rosary preview", "today": "Today’s Rosary",
+    "mysteries": "The mysteries", "try": "Try a decade", "exit": "Close preview",
+    "back": "Previous prayer", "next": "Next",
+    "week": "Mysteries by day", "guide": "All mysteries",
+    "features": "Inside Beadlight", "featureHeading": "Your first decade or your thousandth.",
+    "tour": [
+      {"id":"mystery","title":"Find today’s mysteries","copy":"Open Beadlight to see the traditional mysteries for the day. You can also choose any of the four sets and offer your Rosary for someone on your mind."},
+      {"id":"bead","title":"Keep your place","copy":"Swipe to the next bead. The words of the prayer appear as you go. If you know them by heart, you can hide the text and follow the beads."},
+      {"id":"guided-audio","title":"Listen and pray hands-free","copy":"With Premium, choose a voice and a pace. Each bead advances as the prayer ends, leaving your hands free to hold your own Rosary."},
+      {"id":"journey","title":"Look back on your prayers","copy":"Sign in if you’d like a record of the Rosaries you’ve completed. You can pray without an account, too."}
+    ],
+    "learn": "Learn how to pray the Rosary",
+    "priceHeading": "The full Rosary is free.",
+    "priceNote": "No adverts or account required. For guided audio, you can subscribe in the app.",
+    "free": "Free", "monthly": "£1.99 a month",
+    "included": "All four sets of mysteries, every prayer, bead-by-bead guidance and light and dark modes.",
+    "premium": "Everything in Free, plus spoken prayers, automatic bead advance, a choice of voices, playback speed and background sounds. UK monthly price shown. Check your app store for local plans and prices.",
+    "storyTitle": "Why we made Beadlight",
+    "beginning": "When you’re learning the Rosary, it’s easy to spend half a decade wondering whether you’re on the seventh Hail Mary or the eighth.",
+    "story": "We made Beadlight to take care of the counting and put the words in front of you when you need them. You can keep your own beads in your hands and your intention in mind.",
+    "journal": "Read the Beadlight journal",
+    "faq": [
+      {"question":"Is Beadlight free?","answer":"Yes. You can pray the entire Rosary for free on iPhone and Android. Guided audio is an optional subscription."},
+      {"question":"Do I need an account?","answer":"No. Sign in only if you’d like to save and sync your prayer journey."},
+      {"question":"Can I pray with my own beads?","answer":"Yes. You can read the prayers on screen or listen to guided audio with Premium while you hold your Rosary."},
+      {"question":"Which mysteries are included?","answer":"The Joyful, Sorrowful, Glorious and Luminous Mysteries, with a suggestion for each day of the week."},
+      {"question":"Does Beadlight record my prayers?","answer":"No. Beadlight does not listen to you or use your microphone to count prayers."},
+      {"question":"Is this an official Church app?","answer":"Beadlight is an independent Catholic app. It has no official affiliation with the Catholic Church."},
+      {"question":"How do I cancel Premium?","answer":"Open Subscriptions in the Apple App Store or Google Play account you used to pay. Select Beadlight and cancel there. Deleting your Beadlight account won’t cancel the subscription."},
+      {"question":"Can I suggest a feature?","answer":"Yes. Choose Feature request on the support form. You can see what’s planned on the public roadmap."}
+    ]
+  },
+  "es": {
+    "kicker": "Una aplicación católica",
+    "line1": "Reza el Rosario,",
+    "line2": "cuenta a cuenta.",
+    "lead": "Beadlight te muestra cada oración y recuerda por dónde vas. Reza a tu ritmo o sigue el audio guiado.",
+    "apple": "Descárgalo en el", "google": "DISPONIBLE EN",
+    "preview": "Vista previa interactiva del Rosario", "today": "Rosario de hoy",
+    "mysteries": "Los misterios", "try": "Reza una decena", "exit": "Cerrar",
+    "back": "Oración anterior", "next": "Siguiente",
+    "week": "Misterios de cada día", "guide": "Los misterios",
+    "features": "En Beadlight", "featureHeading": "Para tu primera decena y todas las que siguen.",
+    "tour": [
+      {"id":"mystery","title":"Descubre los misterios de hoy","copy":"Al abrir Beadlight verás los misterios tradicionales del día. También puedes elegir cualquiera de los cuatro grupos y ofrecer tu Rosario por alguien."},
+      {"id":"bead","title":"Sigue cada cuenta","copy":"Desliza el dedo para avanzar. Las palabras aparecen al llegar a cada oración. Si ya las sabes de memoria, puedes ocultar el texto y seguir las cuentas."},
+      {"id":"guided-audio","title":"Escucha y reza con las manos libres","copy":"Con Premium, elige la voz y el ritmo. Al terminar cada oración pasarás a la siguiente cuenta. Puedes tener tu propio rosario entre las manos."},
+      {"id":"journey","title":"Recuerda tus oraciones","copy":"Inicia sesión si quieres guardar los Rosarios que has completado. También puedes rezar sin crear una cuenta."}
+    ],
+    "learn": "Aprende a rezar el Rosario",
+    "priceHeading": "Todo el Rosario es gratis.",
+    "priceNote": "Sin anuncios ni registro obligatorio. Puedes suscribirte desde la aplicación para escuchar el audio guiado.",
+    "free": "Gratis", "monthly": "1,99 £ al mes",
+    "included": "Los cuatro grupos de misterios, todas las oraciones, guía cuenta a cuenta y modos claro y oscuro.",
+    "premium": "Todo lo gratuito y además oraciones en audio, avance automático, varias voces, velocidad ajustable y sonidos de fondo. Se indica el precio mensual del Reino Unido. Consulta los planes y precios en tu tienda.",
+    "storyTitle": "Por qué creamos Beadlight",
+    "beginning": "Cuando aprendes a rezar el Rosario, es fácil pasar media decena preguntándote si estás en la séptima o en la octava avemaría.",
+    "story": "Creamos Beadlight para llevar la cuenta y mostrarte las palabras cuando las necesites. Así puedes tener tu rosario en las manos y recordar la intención por la que rezas.",
+    "journal": "Lee el blog de Beadlight",
+    "faq": [
+      {"question":"¿Es gratis Beadlight?","answer":"Sí. Puedes rezar todo el Rosario gratis en iPhone y Android. La suscripción al audio guiado es opcional."},
+      {"question":"¿Necesito una cuenta?","answer":"No. Inicia sesión si quieres guardar y sincronizar tu historial de oración."},
+      {"question":"¿Puedo usar mi propio rosario?","answer":"Sí. Puedes leer las oraciones en la pantalla o escuchar el audio guiado con Premium mientras usas tu rosario."},
+      {"question":"¿Qué misterios se incluyen?","answer":"Los misterios gozosos, dolorosos, gloriosos y luminosos, con una sugerencia para cada día de la semana."},
+      {"question":"¿Beadlight graba mis oraciones?","answer":"No. Beadlight no te escucha ni accede al micrófono para contar las oraciones."},
+      {"question":"¿Es una aplicación oficial de la Iglesia?","answer":"Beadlight es una aplicación católica independiente, sin afiliación oficial con la Iglesia católica."},
+      {"question":"¿Cómo cancelo Premium?","answer":"Abre las suscripciones de la cuenta de Apple o Google Play con la que pagaste, selecciona Beadlight y cancela la suscripción. Eliminar tu cuenta de Beadlight no cancela la suscripción."},
+      {"question":"¿Puedo sugerir una función?","answer":"Sí. Envíanos tu idea mediante el formulario de soporte. También puedes consultar la hoja de ruta."}
+    ]
+  }
+}
